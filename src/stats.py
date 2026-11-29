@@ -136,12 +136,23 @@ def print_capacity(runs: list[dict]) -> None:
         rate = (no_slot + no_cash) / wanted if wanted else 0.0
         print(f"{stance:<10}{wanted:>9,}{taken:>8,}{no_slot:>10,}{no_cash:>9,}"
               f"{declined:>10,}{rate * 100:>20.1f}%")
-    starved = [st for st in ("copy", "fade", "explore", "value")
-               if (totals.get(st) or {}).get("no_slot", 0) + (totals.get(st) or {}).get("no_cash", 0)
-               > (totals.get(st) or {}).get("taken", 0)]
-    if starved:
-        print(f"\n   {', '.join(starved)} was refused more often than it was filled. Comparing its")
-        print("   returns against an arm that wasn't is comparing capacity, not skill.")
+    arms = [st for st in ("copy", "fade", "explore", "value") if totals.get(st)]
+    starved = [st for st in arms
+               if (totals[st].get("no_slot", 0) + totals[st].get("no_cash", 0))
+               > totals[st].get("taken", 0)]
+    if not starved:
+        return
+    if len(starved) == len(arms):
+        # No unstarved arm is left to compare against, so the advice above --
+        # compare against an arm that had room -- does not apply: there isn't
+        # one. What the table is measuring at that point is the position cap.
+        print("\n   Every arm was refused more often than it was filled. These returns are")
+        print("   a measurement of the position cap at least as much as of any strategy:")
+        print("   each arm placed whichever of its candidates arrived while a slot was free.")
+    else:
+        verb = "was" if len(starved) == 1 else "were"
+        print(f"\n   {', '.join(starved)} {verb} refused more often than filled. Comparing those")
+        print(f"   returns against {', '.join(a for a in arms if a not in starved)} is comparing capacity, not skill.")
 
 
 def pearson(xs: list[float], ys: list[float]) -> float | None:

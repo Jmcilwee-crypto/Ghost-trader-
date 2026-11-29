@@ -173,7 +173,31 @@ def test_the_report_renders_from_real_shaped_state(tmp_path, capsys):
     # explore wanted 43 and was refused 40 -> 93.0%
     assert "93.0%" in out
     # copy was filled 12 times against 1 refusal, so only explore is named.
-    warning = out.split("-- opportunities")[-1]
-    assert "was refused more often than it was filled" in warning
-    named = warning.split("\n   ")[-2]
-    assert "explore" in named and "copy" not in named
+    assert "explore was refused more often than filled" in out
+    assert "against copy" in out
+
+
+def test_when_every_arm_is_starved_the_advice_changes(capsys):
+    """The 'compare against an arm that had room' advice needs such an arm to
+    exist. With all four capped there isn't one, and the table is then
+    measuring the position cap rather than any strategy."""
+    runs = [{"capacity_counting_since": None, "variants": [{"regimes": {}, "capacity": {
+        "copy": {"taken": 4053, "no_slot": 64838, "declined": 15725},
+        "explore": {"taken": 205, "no_slot": 99272, "declined": 83240},
+    }}]}]
+    stats.print_capacity(runs)
+    out = capsys.readouterr().out
+    assert "Every arm was refused more often than it was filled" in out
+    assert "measurement of the position cap" in out
+    assert "is comparing capacity, not skill" not in out
+
+
+def test_one_starved_arm_is_named_against_the_arms_that_had_room(capsys):
+    runs = [{"capacity_counting_since": None, "variants": [{"regimes": {}, "capacity": {
+        "copy": {"taken": 100, "no_slot": 2},
+        "explore": {"taken": 1, "no_slot": 500},
+    }}]}]
+    stats.print_capacity(runs)
+    out = capsys.readouterr().out
+    assert "explore was refused more often than filled" in out
+    assert "against copy" in out
