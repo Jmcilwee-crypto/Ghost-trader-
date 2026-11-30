@@ -1151,7 +1151,7 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 948.5707945161829,
+        "cash": 946.672202131493,
         "positions": {
           "AAPL": {
             "market_id": "AAPL",
@@ -1171,6 +1171,16 @@
             "shares": 0.1563240773316732,
             "avg_price": 227.34,
             "opened_at": 1795751478.6273134,
+            "stance": "momentum"
+          },
+          "NVDA": {
+            "market_id": "NVDA",
+            "token_id": "NVDA",
+            "outcome": "long",
+            "title": "NVDA",
+            "shares": 0.012445705569910622,
+            "avg_price": 152.55,
+            "opened_at": 1796073607.759,
             "stance": "momentum"
           }
         },
@@ -2079,7 +2089,7 @@
     }
   },
   "prices": {
-    "NVDA": 150.49,
+    "NVDA": 152.55,
     "TTWO": 230.22,
     "SPY": 728.32,
     "AAPL": 358.54,
@@ -2393,7 +2403,6 @@
       230.22
     ],
     "NVDA": [
-      202.78,
       210.96,
       203.53,
       211.8,
@@ -2492,7 +2501,8 @@
       165.05,
       155.38,
       149.3,
-      150.49
+      150.49,
+      152.55
     ],
     "MSFT": [
       384.36,
@@ -2607,6 +2617,6 @@
     "note": null
   },
   "scorecard": {},
-  "last_seen_ts": 1796025880.6907308,
+  "last_seen_ts": 1796073607.7641752,
   "seen_hashes": []
 }
