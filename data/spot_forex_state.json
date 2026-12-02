@@ -1063,19 +1063,8 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 991.4396110785319,
-        "positions": {
-          "CHFUSD": {
-            "market_id": "CHFUSD",
-            "token_id": "CHFUSD",
-            "outcome": "long",
-            "title": "CHFUSD",
-            "shares": 6.843554348962019,
-            "avg_price": 1.2036,
-            "opened_at": 1795639145.337728,
-            "stance": "momentum"
-          }
-        },
+        "cash": 999.5571801195646,
+        "positions": {},
         "closed_trades": [
           {
             "market_id": "JPYUSD",
@@ -1258,12 +1247,26 @@
             "reason": "3-bar average dropped below the 10-bar -- trend over",
             "pnl": -0.004773174262791818,
             "stance": "momentum"
+          },
+          {
+            "market_id": "CHFUSD",
+            "token_id": "CHFUSD",
+            "outcome": "long",
+            "title": "CHFUSD",
+            "shares": 6.843554348962019,
+            "avg_price": 1.2036,
+            "exit_price": 1.1864,
+            "opened_at": 1795639145.337728,
+            "closed_at": 1796198124.9358559,
+            "reason": "3-bar average dropped below the 10-bar -- trend over",
+            "pnl": -0.11933297337806943,
+            "stance": "momentum"
           }
         ],
         "peak_equity": 999.9943640043593,
-        "max_drawdown": 0.00040955684795347246,
+        "max_drawdown": 0.00043718634877511876,
         "fee_rate": 0.0002,
-        "fees_paid": 0.03181919627632356
+        "fees_paid": 0.03344303485224527
       }
     },
     "risky-momentum-5/15": {
@@ -1807,15 +1810,14 @@
     }
   },
   "prices": {
-    "AUDUSD": 0.66108,
-    "CHFUSD": 1.1902,
-    "EURUSD": 1.0894,
-    "GBPUSD": 1.3048,
-    "JPYUSD": 0.0062642
+    "EURUSD": 1.0907,
+    "GBPUSD": 1.3056,
+    "JPYUSD": 0.0062551,
+    "AUDUSD": 0.66494,
+    "CHFUSD": 1.1864
   },
   "bars": {
     "AUDUSD": [
-      0.71698,
       0.72435,
       0.72569,
       0.72335,
@@ -1964,10 +1966,10 @@
       0.65699,
       0.66354,
       0.66685,
-      0.66108
+      0.66108,
+      0.66494
     ],
     "CHFUSD": [
-      1.2751,
       1.2834,
       1.2854,
       1.2845,
@@ -2116,10 +2118,10 @@
       1.2036,
       1.1991,
       1.1966,
-      1.1902
+      1.1902,
+      1.1864
     ],
     "EURUSD": [
-      1.1686,
       1.1762,
       1.177,
       1.1761,
@@ -2268,10 +2270,10 @@
       1.0935,
       1.0975,
       1.0957,
-      1.0894
+      1.0894,
+      1.0907
     ],
     "GBPUSD": [
-      1.3534,
       1.3618,
       1.3621,
       1.3611,
@@ -2420,10 +2422,10 @@
       1.306,
       1.3104,
       1.3122,
-      1.3048
+      1.3048,
+      1.3056
     ],
     "JPYUSD": [
-      0.0063366,
       0.0064014,
       0.0063943,
       0.006379,
@@ -2572,7 +2574,8 @@
       0.0062765,
       0.006279,
       0.0062679,
-      0.0062642
+      0.0062642,
+      0.0062551
     ]
   },
   "research": {
@@ -2582,6 +2585,6 @@
     "last_error": null
   },
   "scorecard": {},
-  "last_seen_ts": 1796119242.175775,
+  "last_seen_ts": 1796198124.9396825,
   "seen_hashes": []
 }

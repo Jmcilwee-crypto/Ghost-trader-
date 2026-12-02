@@ -200,3 +200,4 @@
 {"ts": 1795817418.4981976, "bot": "risky-momentum-3/10", "symbol": "JPYUSD", "action": "sell", "price": 0.0062679, "pnl": -0.0, "reason": "3-bar average dropped below the 10-bar -- trend over", "strength_pct": 50.0}
 {"ts": 1795817418.4985795, "bot": "risky-momentum-5/15", "symbol": "JPYUSD", "action": "sell", "price": 0.0062679, "pnl": -0.0, "reason": "5-bar average dropped below the 15-bar -- trend over", "strength_pct": 50.0}
 {"ts": 1796073607.568294, "bot": "risky-momentum-5/15", "symbol": "CHFUSD", "action": "buy", "price": 1.1902, "usd": 2.81, "reason": "5-bar average is 0.07% above the 15-bar -- uptrend", "strength_pct": 1.4}
+{"ts": 1796198124.9359155, "bot": "risky-momentum-3/10", "symbol": "CHFUSD", "action": "sell", "price": 1.1864, "pnl": -0.12, "reason": "3-bar average dropped below the 10-bar -- trend over", "strength_pct": 50.0}

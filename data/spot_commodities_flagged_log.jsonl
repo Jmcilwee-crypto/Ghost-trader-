@@ -1,4 +1,3 @@
-{"ts": 1791645849.1081338, "bot": "meanrev-35", "symbol": "PAXGUSDT", "action": "sell", "price": 4183.78, "pnl": -0.01, "reason": "RSI recovered to 65 -- back to normal", "strength_pct": 50.0}
 {"ts": 1791675407.211954, "bot": "momentum-5/20", "symbol": "XAUTUSDT", "action": "sell", "price": 4183.17, "pnl": 0.06, "reason": "5-bar average dropped below the 20-bar -- trend over", "strength_pct": 50.0}
 {"ts": 1791675407.2124124, "bot": "momentum-20/100", "symbol": "XAUTUSDT", "action": "buy", "price": 4183.17, "usd": 7.14, "reason": "20-bar average is 0.71% above the 100-bar -- uptrend", "strength_pct": 14.3}
 {"ts": 1791675407.2129462, "bot": "meanrev-35", "symbol": "XAUTUSDT", "action": "buy", "price": 4183.17, "usd": 21.23, "reason": "RSI 34 -- oversold below 35", "strength_pct": 42.5}
@@ -298,3 +297,4 @@
 {"ts": 1796073606.0205843, "bot": "vol-momentum", "symbol": "PAXGUSDT", "action": "sell", "price": 3616.71, "pnl": 0.09, "reason": "10-bar average dropped below the 50-bar -- trend over", "strength_pct": 50.0}
 {"ts": 1796073606.0207863, "bot": "momentum-tp", "symbol": "PAXGUSDT", "action": "sell", "price": 3616.71, "pnl": 0.09, "reason": "10-bar average dropped below the 50-bar -- trend over", "strength_pct": 50.0}
 {"ts": 1796119232.3222256, "bot": "momentum-5/20", "symbol": "PAXGUSDT", "action": "buy", "price": 3638.47, "usd": 3.32, "reason": "5-bar average is 0.33% above the 20-bar -- uptrend", "strength_pct": 6.6}
+{"ts": 1796198122.7025414, "bot": "momentum-5/20", "symbol": "PAXGUSDT", "action": "sell", "price": 3603.42, "pnl": -0.04, "reason": "5-bar average dropped below the 20-bar -- trend over", "strength_pct": 50.0}
