@@ -1,4 +1,3 @@
-{"ts": 1795297700.4284403, "bot": "momentum-tp", "symbol": "XRPUSDT", "action": "buy", "price": 0.9284, "usd": 1.3, "reason": "10-bar average is 0.13% above the 50-bar -- uptrend", "strength_pct": 2.6}
 {"ts": 1795297700.428716, "bot": "momentum-10/50", "symbol": "BTCUSDT", "action": "buy", "price": 60288.28, "usd": 1.22, "reason": "10-bar average is 0.12% above the 50-bar -- uptrend", "strength_pct": 2.4}
 {"ts": 1795297700.4290013, "bot": "meanrev-35", "symbol": "BTCUSDT", "action": "sell", "price": 60288.28, "pnl": -1.22, "reason": "RSI recovered to 78 -- back to normal", "strength_pct": 50.0}
 {"ts": 1795297700.4292538, "bot": "vol-momentum", "symbol": "BTCUSDT", "action": "buy", "price": 60288.28, "usd": 1.22, "reason": "10-bar average is 0.12% above the 50-bar -- uptrend; volatility 1.43% vs 2.00% target -> sizing at 100% (moved +2.3%)", "strength_pct": 2.4}
@@ -298,3 +297,4 @@
 {"ts": 1796290441.2080746, "bot": "meanrev-25", "symbol": "ETHUSDT", "action": "buy", "price": 1558.53, "usd": 31.38, "reason": "RSI 19 -- oversold below 25", "strength_pct": 63.8}
 {"ts": 1796290441.208479, "bot": "meanrev-30", "symbol": "ETHUSDT", "action": "buy", "price": 1558.53, "usd": 37.51, "reason": "RSI 19 -- oversold below 30", "strength_pct": 76.5}
 {"ts": 1796290441.2088146, "bot": "meanrev-35", "symbol": "ETHUSDT", "action": "buy", "price": 1558.53, "usd": 41.5, "reason": "RSI 19 -- oversold below 35", "strength_pct": 85.5}
+{"ts": 1796367608.044901, "bot": "momentum-5/20", "symbol": "SOLUSDT", "action": "buy", "price": 67.32, "usd": 1.64, "reason": "5-bar average is 0.17% above the 20-bar -- uptrend", "strength_pct": 3.3}
