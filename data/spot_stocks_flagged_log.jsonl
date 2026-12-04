@@ -243,3 +243,8 @@
 {"ts": 1796119242.484381, "bot": "risky-momentum-3/10", "symbol": "SPY", "action": "buy", "price": 732.92, "usd": 13.41, "reason": "3-bar average is 0.45% above the 10-bar -- uptrend", "strength_pct": 9.0}
 {"ts": 1796398968.6624527, "bot": "meanrev-25", "symbol": "MSFT", "action": "buy", "price": 467.11, "usd": 30.07, "reason": "RSI 20 -- oversold below 25", "strength_pct": 60.2}
 {"ts": 1796398968.662901, "bot": "risky-meanrev-20", "symbol": "MSFT", "action": "buy", "price": 467.11, "usd": 80.06, "reason": "RSI 20 -- oversold below 20", "strength_pct": 40.3}
+{"ts": 1796424248.9792564, "bot": "momentum-5/20", "symbol": "AAPL", "action": "sell", "price": 345.87, "pnl": -0.06, "reason": "5-bar average dropped below the 20-bar -- trend over", "strength_pct": 50.0}
+{"ts": 1796424248.9798026, "bot": "risky-momentum-3/10", "symbol": "AAPL", "action": "sell", "price": 345.87, "pnl": -0.24, "reason": "3-bar average dropped below the 10-bar -- trend over", "strength_pct": 50.0}
+{"ts": 1796424248.9804995, "bot": "risky-momentum-5/15", "symbol": "AAPL", "action": "sell", "price": 345.87, "pnl": -0.13, "reason": "5-bar average dropped below the 15-bar -- trend over", "strength_pct": 50.0}
+{"ts": 1796424248.9809842, "bot": "risky-breakout-10", "symbol": "AAPL", "action": "sell", "price": 345.87, "pnl": -3.43, "reason": "Fell below the 5-bar low -- breakout failed", "strength_pct": 50.0}
+{"ts": 1796424248.9815464, "bot": "risky-nostop-5/20", "symbol": "AAPL", "action": "sell", "price": 345.87, "pnl": -0.31, "reason": "5-bar average dropped below the 20-bar -- trend over", "strength_pct": 50.0}
