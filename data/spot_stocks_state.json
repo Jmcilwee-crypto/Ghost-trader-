@@ -349,7 +349,7 @@
           }
         ],
         "peak_equity": 1009.5472366777366,
-        "max_drawdown": 0.01605444061980984,
+        "max_drawdown": 0.016128389395287768,
         "fee_rate": 0.0,
         "fees_paid": 0.0
       }
@@ -363,7 +363,7 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 948.1305589516792,
+        "cash": 918.0560513437387,
         "positions": {
           "NVDA": {
             "market_id": "NVDA",
@@ -373,6 +373,16 @@
             "shares": 0.33530030863239285,
             "avg_price": 125.53,
             "opened_at": 1795337543.7158585,
+            "stance": "mean_reversion"
+          },
+          "MSFT": {
+            "market_id": "MSFT",
+            "token_id": "MSFT",
+            "outcome": "long",
+            "title": "MSFT",
+            "shares": 0.06438420844756171,
+            "avg_price": 467.11,
+            "opened_at": 1796398968.6624033,
             "stance": "mean_reversion"
           }
         },
@@ -1632,7 +1642,7 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 876.6432299375497,
+        "cash": 796.5879632209178,
         "positions": {
           "NVDA": {
             "market_id": "NVDA",
@@ -1642,6 +1652,16 @@
             "shares": 0.7759484053723764,
             "avg_price": 125.53,
             "opened_at": 1795337543.7170835,
+            "stance": "mean_reversion"
+          },
+          "MSFT": {
+            "market_id": "MSFT",
+            "token_id": "MSFT",
+            "outcome": "long",
+            "title": "MSFT",
+            "shares": 0.17138418513119355,
+            "avg_price": 467.11,
+            "opened_at": 1796398968.6628666,
             "stance": "mean_reversion"
           }
         },
@@ -2099,11 +2119,11 @@
     }
   },
   "prices": {
+    "MSFT": 467.11,
     "NVDA": 150.57,
     "TTWO": 230.22,
     "SPY": 738.86,
-    "AAPL": 358.54,
-    "MSFT": 492.85
+    "AAPL": 358.54
   },
   "bars": {
     "AAPL": [
@@ -2515,10 +2535,6 @@
       150.57
     ],
     "MSFT": [
-      384.36,
-      385.1,
-      390.99,
-      384.93,
       395.63,
       401.1,
       393.82,
@@ -2614,7 +2630,11 @@
       492.5,
       496.13,
       489.93,
-      492.85
+      492.85,
+      487.2,
+      475.46,
+      476.54,
+      467.11
     ]
   },
   "research": {
@@ -2627,6 +2647,6 @@
     "note": null
   },
   "scorecard": {},
-  "last_seen_ts": 1796367639.9560921,
+  "last_seen_ts": 1796398968.6701348,
   "seen_hashes": []
 }
