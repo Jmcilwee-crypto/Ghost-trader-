@@ -559,7 +559,7 @@
           }
         ],
         "peak_equity": 1005.2648755715616,
-        "max_drawdown": 0.011287098083919579,
+        "max_drawdown": 0.011304699429880589,
         "fee_rate": 0.0,
         "fees_paid": 0.0
       }
@@ -1165,7 +1165,7 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 941.7516632017497,
+        "cash": 943.479251591909,
         "positions": {
           "TTWO": {
             "market_id": "TTWO",
@@ -1175,16 +1175,6 @@
             "shares": 0.1563240773316732,
             "avg_price": 227.34,
             "opened_at": 1795751478.6273134,
-            "stance": "momentum"
-          },
-          "NVDA": {
-            "market_id": "NVDA",
-            "token_id": "NVDA",
-            "outcome": "long",
-            "title": "NVDA",
-            "shares": 0.012445705569910622,
-            "avg_price": 152.55,
-            "opened_at": 1796073607.759,
             "stance": "momentum"
           },
           "SPY": {
@@ -1421,6 +1411,20 @@
             "closed_at": 1796424248.9797645,
             "reason": "3-bar average dropped below the 10-bar -- trend over",
             "pnl": -0.23831216313091375,
+            "stance": "momentum"
+          },
+          {
+            "market_id": "NVDA",
+            "token_id": "NVDA",
+            "outcome": "long",
+            "title": "NVDA",
+            "shares": 0.012445705569910622,
+            "avg_price": 152.55,
+            "exit_price": 138.81,
+            "opened_at": 1796073607.759,
+            "closed_at": 1796442620.0641263,
+            "reason": "Stop loss hit -- down -9.0% from entry",
+            "pnl": -0.17100399453057213,
             "stance": "momentum"
           }
         ],
@@ -2139,11 +2143,11 @@
     }
   },
   "prices": {
-    "AAPL": 345.87,
-    "MSFT": 467.11,
-    "NVDA": 150.57,
+    "NVDA": 138.81,
     "TTWO": 230.22,
-    "SPY": 738.86
+    "SPY": 738.86,
+    "AAPL": 345.87,
+    "MSFT": 467.11
   },
   "bars": {
     "AAPL": [
@@ -2453,7 +2457,6 @@
       230.22
     ],
     "NVDA": [
-      212.5,
       207.4,
       202.81,
       203.28,
@@ -2552,7 +2555,8 @@
       152.55,
       156.67,
       151.72,
-      150.57
+      150.57,
+      138.81
     ],
     "MSFT": [
       395.63,
@@ -2667,6 +2671,6 @@
     "note": null
   },
   "scorecard": {},
-  "last_seen_ts": 1796424248.9881015,
+  "last_seen_ts": 1796442620.0701797,
   "seen_hashes": []
 }

@@ -683,7 +683,7 @@
           }
         ],
         "peak_equity": 1000.0655635321914,
-        "max_drawdown": 0.000583081756964871,
+        "max_drawdown": 0.0005888474618890963,
         "fee_rate": 0.001,
         "fees_paid": 0.24945644561743036
       }
@@ -4601,16 +4601,11 @@
     }
   },
   "prices": {
-    "PAXGUSDT": 3758.63,
-    "XAUTUSDT": 3886.52
+    "XAUTUSDT": 3886.52,
+    "PAXGUSDT": 3757.52
   },
   "bars": {
     "PAXGUSDT": [
-      3642.1,
-      3642.77,
-      3644.77,
-      3643.67,
-      3643.42,
       3646.43,
       3649.94,
       3649.64,
@@ -4755,7 +4750,12 @@
       3755.46,
       3760.86,
       3765.39,
-      3758.63
+      3740.03,
+      3750.33,
+      3762.47,
+      3759.04,
+      3757.98,
+      3757.52
     ],
     "XAUTUSDT": [
       3990.52,
@@ -4917,9 +4917,9 @@
     "sources": {
       "PAXGUSDT": "coinbase"
     },
-    "last_error": "coinbase: 404 Client Error: Not Found for url: https://api.exchange.coinbase.com/products/XAUT-USD/candles?granularity=3600"
+    "last_error": null
   },
   "scorecard": {},
-  "last_seen_ts": 1796424247.0876422,
+  "last_seen_ts": 1796442617.615288,
   "seen_hashes": []
 }

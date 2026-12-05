@@ -248,3 +248,4 @@
 {"ts": 1796424248.9804995, "bot": "risky-momentum-5/15", "symbol": "AAPL", "action": "sell", "price": 345.87, "pnl": -0.13, "reason": "5-bar average dropped below the 15-bar -- trend over", "strength_pct": 50.0}
 {"ts": 1796424248.9809842, "bot": "risky-breakout-10", "symbol": "AAPL", "action": "sell", "price": 345.87, "pnl": -3.43, "reason": "Fell below the 5-bar low -- breakout failed", "strength_pct": 50.0}
 {"ts": 1796424248.9815464, "bot": "risky-nostop-5/20", "symbol": "AAPL", "action": "sell", "price": 345.87, "pnl": -0.31, "reason": "5-bar average dropped below the 20-bar -- trend over", "strength_pct": 50.0}
+{"ts": 1796442620.064199, "bot": "risky-momentum-3/10", "symbol": "NVDA", "action": "sell", "price": 138.81, "pnl": -0.17, "reason": "Stop loss hit -- down -9.0% from entry", "strength_pct": 50.0}
