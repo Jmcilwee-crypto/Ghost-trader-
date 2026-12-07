@@ -583,7 +583,7 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 909.2987533971617,
+        "cash": 863.0508071470817,
         "positions": {
           "SPY": {
             "market_id": "SPY",
@@ -603,6 +603,16 @@
             "shares": 0.39139503021882355,
             "avg_price": 125.53,
             "opened_at": 1795337543.7167158,
+            "stance": "mean_reversion"
+          },
+          "MSFT": {
+            "market_id": "MSFT",
+            "token_id": "MSFT",
+            "outcome": "long",
+            "title": "MSFT",
+            "shares": 0.1027732138890667,
+            "avg_price": 450.0,
+            "opened_at": 1796634621.3878975,
             "stance": "mean_reversion"
           }
         },
@@ -2177,11 +2187,11 @@
     }
   },
   "prices": {
-    "MSFT": 450.0,
     "NVDA": 138.81,
     "TTWO": 230.22,
     "SPY": 728.08,
-    "AAPL": 345.87
+    "AAPL": 345.87,
+    "MSFT": 450.0
   },
   "bars": {
     "AAPL": [
@@ -2705,6 +2715,6 @@
     "note": null
   },
   "scorecard": {},
-  "last_seen_ts": 1796604342.46432,
+  "last_seen_ts": 1796634621.3942204,
   "seen_hashes": []
 }

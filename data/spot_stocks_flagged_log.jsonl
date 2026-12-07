@@ -253,3 +253,4 @@
 {"ts": 1796474729.2973666, "bot": "risky-momentum-5/15", "symbol": "SPY", "action": "buy", "price": 728.08, "usd": 39.19, "reason": "5-bar average is 0.98% above the 15-bar -- uptrend", "strength_pct": 19.7}
 {"ts": 1796474729.2977362, "bot": "risky-nostop-5/20", "symbol": "SPY", "action": "buy", "price": 728.08, "usd": 10.48, "reason": "5-bar average is 0.21% above the 20-bar -- uptrend", "strength_pct": 4.2}
 {"ts": 1796604342.4584653, "bot": "meanrev-35", "symbol": "MSFT", "action": "sell", "price": 450.0, "pnl": -3.39, "reason": "Stop loss hit -- down -11.3% from entry", "strength_pct": 50.0}
+{"ts": 1796634621.3879905, "bot": "meanrev-35", "symbol": "MSFT", "action": "buy", "price": 450.0, "usd": 46.25, "reason": "RSI 16 -- oversold below 35", "strength_pct": 93.8}
