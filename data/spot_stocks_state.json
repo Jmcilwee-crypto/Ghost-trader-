@@ -9,7 +9,7 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 966.9909088133048,
+        "cash": 969.063038530085,
         "positions": {
           "IBM": {
             "market_id": "IBM",
@@ -29,16 +29,6 @@
             "shares": 0.11553374863930695,
             "avg_price": 207.4,
             "opened_at": 1794278544.9866378,
-            "stance": "momentum"
-          },
-          "SPY": {
-            "market_id": "SPY",
-            "token_id": "SPY",
-            "outcome": "long",
-            "title": "SPY",
-            "shares": 0.0028734083767093053,
-            "avg_price": 728.08,
-            "opened_at": 1796474729.2968018,
             "stance": "momentum"
           }
         },
@@ -195,6 +185,20 @@
             "closed_at": 1796424248.979187,
             "reason": "5-bar average dropped below the 20-bar -- trend over",
             "pnl": -0.062008630395581577,
+            "stance": "momentum"
+          },
+          {
+            "market_id": "SPY",
+            "token_id": "SPY",
+            "outcome": "long",
+            "title": "SPY",
+            "shares": 0.0028734083767093053,
+            "avg_price": 728.08,
+            "exit_price": 721.14,
+            "opened_at": 1796474729.2968018,
+            "closed_at": 1796759756.776898,
+            "reason": "5-bar average dropped below the 20-bar -- trend over",
+            "pnl": -0.019941454134362768,
             "stance": "momentum"
           }
         ],
@@ -1453,7 +1457,7 @@
           }
         ],
         "peak_equity": 1006.4828311344118,
-        "max_drawdown": 0.013605783905817294,
+        "max_drawdown": 0.013731937557072228,
         "fee_rate": 0.0,
         "fees_paid": 0.0
       }
@@ -1932,7 +1936,7 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 859.5671973290571,
+        "cash": 869.9487652256673,
         "positions": {
           "TTWO": {
             "market_id": "TTWO",
@@ -1942,16 +1946,6 @@
             "shares": 0.573952874873515,
             "avg_price": 207.4,
             "opened_at": 1794278544.988059,
-            "stance": "momentum"
-          },
-          "SPY": {
-            "market_id": "SPY",
-            "token_id": "SPY",
-            "outcome": "long",
-            "title": "SPY",
-            "shares": 0.014396050554136853,
-            "avg_price": 728.08,
-            "opened_at": 1796474729.2977006,
             "stance": "momentum"
           }
         },
@@ -2109,6 +2103,20 @@
             "reason": "5-bar average dropped below the 20-bar -- trend over",
             "pnl": -0.3105030094620531,
             "stance": "momentum"
+          },
+          {
+            "market_id": "SPY",
+            "token_id": "SPY",
+            "outcome": "long",
+            "title": "SPY",
+            "shares": 0.014396050554136853,
+            "avg_price": 728.08,
+            "exit_price": 721.14,
+            "opened_at": 1796474729.2977006,
+            "closed_at": 1796759756.7773921,
+            "reason": "5-bar average dropped below the 20-bar -- trend over",
+            "pnl": -0.09990859084571113,
+            "stance": "momentum"
           }
         ],
         "peak_equity": 1006.089624999775,
@@ -2187,11 +2195,11 @@
     }
   },
   "prices": {
+    "SPY": 721.14,
     "AAPL": 349.46,
     "MSFT": 450.0,
     "NVDA": 138.81,
-    "TTWO": 230.22,
-    "SPY": 728.08
+    "TTWO": 230.22
   },
   "bars": {
     "AAPL": [
@@ -2297,7 +2305,6 @@
       349.46
     ],
     "SPY": [
-      750.72,
       743.29,
       742.09,
       748.28,
@@ -2396,7 +2403,8 @@
       739.05,
       738.86,
       739.18,
-      728.08
+      728.08,
+      721.14
     ],
     "TTWO": [
       246.1,
@@ -2715,6 +2723,6 @@
     "note": null
   },
   "scorecard": {},
-  "last_seen_ts": 1796716605.4431567,
+  "last_seen_ts": 1796759756.7846725,
   "seen_hashes": []
 }
