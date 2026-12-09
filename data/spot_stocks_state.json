@@ -313,18 +313,8 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 907.8496131849172,
+        "cash": 956.2697252797917,
         "positions": {
-          "MSFT": {
-            "market_id": "MSFT",
-            "token_id": "MSFT",
-            "outcome": "long",
-            "title": "MSFT",
-            "shares": 0.10153521241166437,
-            "avg_price": 492.44,
-            "opened_at": 1789124715.262881,
-            "stance": "momentum"
-          },
           "AAPL": {
             "market_id": "AAPL",
             "token_id": "AAPL",
@@ -363,6 +353,20 @@
             "closed_at": 1794557716.1359017,
             "reason": "20-bar average dropped below the 100-bar -- trend over",
             "pnl": -0.025709294430832585,
+            "stance": "momentum"
+          },
+          {
+            "market_id": "MSFT",
+            "token_id": "MSFT",
+            "outcome": "long",
+            "title": "MSFT",
+            "shares": 0.10153521241166437,
+            "avg_price": 492.44,
+            "exit_price": 476.88,
+            "opened_at": 1789124715.262881,
+            "closed_at": 1796790400.6639183,
+            "reason": "20-bar average dropped below the 100-bar -- trend over",
+            "pnl": -1.5798879051254957,
             "stance": "momentum"
           }
         ],
@@ -2195,11 +2199,11 @@
     }
   },
   "prices": {
-    "SPY": 721.14,
-    "AAPL": 349.46,
-    "MSFT": 450.0,
+    "MSFT": 476.88,
     "NVDA": 138.81,
-    "TTWO": 230.22
+    "TTWO": 230.22,
+    "SPY": 721.14,
+    "AAPL": 349.46
   },
   "bars": {
     "AAPL": [
@@ -2611,8 +2615,6 @@
       138.81
     ],
     "MSFT": [
-      401.1,
-      393.82,
       402.29,
       397.75,
       390.34,
@@ -2710,7 +2712,9 @@
       475.46,
       476.54,
       467.11,
-      450.0
+      450.0,
+      458.57,
+      476.88
     ]
   },
   "research": {
@@ -2723,6 +2727,6 @@
     "note": null
   },
   "scorecard": {},
-  "last_seen_ts": 1796759756.7846725,
+  "last_seen_ts": 1796790400.669753,
   "seen_hashes": []
 }
