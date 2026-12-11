@@ -1,5 +1,3 @@
-{"ts": 1795869103.962955, "bot": "momentum-20/100", "symbol": "BTCUSDT", "action": "sell", "price": 59214.09, "pnl": -0.12, "reason": "20-bar average dropped below the 100-bar -- trend over", "strength_pct": 50.0}
-{"ts": 1795869103.9833817, "bot": "momentum-10/50", "symbol": "SOLUSDT", "action": "sell", "price": 70.84, "pnl": -0.05, "reason": "10-bar average dropped below the 50-bar -- trend over", "strength_pct": 50.0}
 {"ts": 1795869103.9850564, "bot": "vol-momentum", "symbol": "SOLUSDT", "action": "sell", "price": 70.84, "pnl": -0.05, "reason": "10-bar average dropped below the 50-bar -- trend over", "strength_pct": 50.0}
 {"ts": 1795869103.9892633, "bot": "momentum-tp", "symbol": "SOLUSDT", "action": "sell", "price": 70.84, "pnl": -0.05, "reason": "10-bar average dropped below the 50-bar -- trend over", "strength_pct": 50.0}
 {"ts": 1795916250.1521769, "bot": "momentum-20/100", "symbol": "BNBUSDT", "action": "sell", "price": 550.8, "pnl": -0.0, "reason": "20-bar average dropped below the 100-bar -- trend over", "strength_pct": 50.0}
@@ -298,3 +296,5 @@
 {"ts": 1796949538.7392645, "bot": "momentum-20/100", "symbol": "BNBUSDT", "action": "sell", "price": 440.35, "pnl": -0.01, "reason": "20-bar average dropped below the 100-bar -- trend over", "strength_pct": 50.0}
 {"ts": 1796949538.739602, "bot": "vol-momentum", "symbol": "BNBUSDT", "action": "sell", "price": 440.35, "pnl": -0.78, "reason": "10-bar average dropped below the 50-bar -- trend over", "strength_pct": 50.0}
 {"ts": 1796949538.7398815, "bot": "momentum-tp", "symbol": "BNBUSDT", "action": "sell", "price": 440.35, "pnl": -0.78, "reason": "10-bar average dropped below the 50-bar -- trend over", "strength_pct": 50.0}
+{"ts": 1797003950.4553397, "bot": "momentum-20/100", "symbol": "XRPUSDT", "action": "sell", "price": 0.7668, "pnl": -0.67, "reason": "20-bar average dropped below the 100-bar -- trend over", "strength_pct": 50.0}
+{"ts": 1797003950.4557095, "bot": "momentum-20/100", "symbol": "ETHUSDT", "action": "sell", "price": 1434.08, "pnl": -0.19, "reason": "20-bar average dropped below the 100-bar -- trend over", "strength_pct": 50.0}

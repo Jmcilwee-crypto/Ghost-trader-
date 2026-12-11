@@ -258,3 +258,8 @@
 {"ts": 1796759756.7774296, "bot": "risky-nostop-5/20", "symbol": "SPY", "action": "sell", "price": 721.14, "pnl": -0.1, "reason": "5-bar average dropped below the 20-bar -- trend over", "strength_pct": 50.0}
 {"ts": 1796790400.6639986, "bot": "momentum-20/100", "symbol": "MSFT", "action": "sell", "price": 476.88, "pnl": -1.58, "reason": "20-bar average dropped below the 100-bar -- trend over", "strength_pct": 50.0}
 {"ts": 1796949542.272066, "bot": "meanrev-30", "symbol": "MSFT", "action": "sell", "price": 441.6, "pnl": -3.03, "reason": "Stop loss hit -- down -11.0% from entry", "strength_pct": 50.0}
+{"ts": 1797003953.4451463, "bot": "momentum-20/100", "symbol": "TTWO", "action": "buy", "price": 225.8, "usd": 22.98, "reason": "20-bar average is 2.31% above the 100-bar -- uptrend", "strength_pct": 46.3}
+{"ts": 1797003953.4454427, "bot": "breakout-20", "symbol": "TTWO", "action": "sell", "price": 225.8, "pnl": 0.26, "reason": "Fell below the 10-bar low -- breakout failed", "strength_pct": 50.0}
+{"ts": 1797003953.4459405, "bot": "risky-momentum-3/10", "symbol": "TTWO", "action": "sell", "price": 225.8, "pnl": -0.24, "reason": "3-bar average dropped below the 10-bar -- trend over", "strength_pct": 50.0}
+{"ts": 1797003953.4462502, "bot": "risky-breakout-10", "symbol": "TTWO", "action": "sell", "price": 225.8, "pnl": -1.86, "reason": "Fell below the 5-bar low -- breakout failed", "strength_pct": 50.0}
+{"ts": 1797003953.4467356, "bot": "meanrev-30", "symbol": "MSFT", "action": "buy", "price": 441.6, "usd": 19.82, "reason": "RSI 30 -- oversold below 30", "strength_pct": 40.0}
