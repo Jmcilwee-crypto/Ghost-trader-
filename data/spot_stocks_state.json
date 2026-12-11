@@ -439,7 +439,7 @@
           }
         ],
         "peak_equity": 1003.4718748914556,
-        "max_drawdown": 0.010670843956189802,
+        "max_drawdown": 0.012406097685663513,
         "fee_rate": 0.0,
         "fees_paid": 0.0
       }
@@ -453,7 +453,7 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 916.3437224475861,
+        "cash": 940.9026536906869,
         "positions": {
           "NVDA": {
             "market_id": "NVDA",
@@ -463,16 +463,6 @@
             "shares": 0.3715820450476684,
             "avg_price": 125.53,
             "opened_at": 1795337543.7162464,
-            "stance": "mean_reversion"
-          },
-          "MSFT": {
-            "market_id": "MSFT",
-            "token_id": "MSFT",
-            "outcome": "long",
-            "title": "MSFT",
-            "shares": 0.0556135218367319,
-            "avg_price": 496.13,
-            "opened_at": 1795606940.036538,
             "stance": "mean_reversion"
           }
         },
@@ -574,10 +564,24 @@
             "reason": "Stop loss hit -- down -14.0% from entry",
             "pnl": -5.921540222471478,
             "stance": "mean_reversion"
+          },
+          {
+            "market_id": "MSFT",
+            "token_id": "MSFT",
+            "outcome": "long",
+            "title": "MSFT",
+            "shares": 0.0556135218367319,
+            "avg_price": 496.13,
+            "exit_price": 441.6,
+            "opened_at": 1795606940.036538,
+            "closed_at": 1796949542.2719762,
+            "reason": "Stop loss hit -- down -11.0% from entry",
+            "pnl": -3.0326053457569877,
+            "stance": "mean_reversion"
           }
         ],
         "peak_equity": 1005.2648755715616,
-        "max_drawdown": 0.012978320365391816,
+        "max_drawdown": 0.014930089593660557,
         "fee_rate": 0.0,
         "fees_paid": 0.0
       }
@@ -1754,7 +1758,7 @@
           }
         ],
         "peak_equity": 1004.7135142442604,
-        "max_drawdown": 0.028381305217334046,
+        "max_drawdown": 0.029242990415978023,
         "fee_rate": 0.0,
         "fees_paid": 0.0
       }
@@ -2199,11 +2203,11 @@
     }
   },
   "prices": {
+    "MSFT": 441.6,
     "NVDA": 132.82,
     "TTWO": 230.22,
     "SPY": 721.14,
-    "AAPL": 349.46,
-    "MSFT": 476.88
+    "AAPL": 349.46
   },
   "bars": {
     "AAPL": [
@@ -2615,8 +2619,6 @@
       132.82
     ],
     "MSFT": [
-      402.29,
-      397.75,
       390.34,
       381.58,
       381.7,
@@ -2714,7 +2716,9 @@
       467.11,
       450.0,
       458.57,
-      476.88
+      476.88,
+      457.89,
+      441.6
     ]
   },
   "research": {
@@ -2727,6 +2731,6 @@
     "note": null
   },
   "scorecard": {},
-  "last_seen_ts": 1796888122.26995,
+  "last_seen_ts": 1796949542.2799664,
   "seen_hashes": []
 }

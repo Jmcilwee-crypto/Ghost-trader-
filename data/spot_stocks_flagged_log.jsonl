@@ -257,3 +257,4 @@
 {"ts": 1796759756.7769434, "bot": "momentum-5/20", "symbol": "SPY", "action": "sell", "price": 721.14, "pnl": -0.02, "reason": "5-bar average dropped below the 20-bar -- trend over", "strength_pct": 50.0}
 {"ts": 1796759756.7774296, "bot": "risky-nostop-5/20", "symbol": "SPY", "action": "sell", "price": 721.14, "pnl": -0.1, "reason": "5-bar average dropped below the 20-bar -- trend over", "strength_pct": 50.0}
 {"ts": 1796790400.6639986, "bot": "momentum-20/100", "symbol": "MSFT", "action": "sell", "price": 476.88, "pnl": -1.58, "reason": "20-bar average dropped below the 100-bar -- trend over", "strength_pct": 50.0}
+{"ts": 1796949542.272066, "bot": "meanrev-30", "symbol": "MSFT", "action": "sell", "price": 441.6, "pnl": -3.03, "reason": "Stop loss hit -- down -11.0% from entry", "strength_pct": 50.0}
