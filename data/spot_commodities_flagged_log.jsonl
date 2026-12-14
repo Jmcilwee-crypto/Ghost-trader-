@@ -1,7 +1,3 @@
-{"ts": 1792062468.7443688, "bot": "momentum-10/50", "symbol": "PAXGUSDT", "action": "buy", "price": 4155.46, "usd": 1.3, "reason": "10-bar average is 0.13% above the 50-bar -- uptrend", "strength_pct": 2.6}
-{"ts": 1792062468.7447987, "bot": "vol-momentum", "symbol": "PAXGUSDT", "action": "buy", "price": 4155.46, "usd": 1.3, "reason": "10-bar average is 0.13% above the 50-bar -- uptrend; volatility 0.25% vs 2.00% target -> sizing at 100% (moved +1.7%)", "strength_pct": 2.6}
-{"ts": 1792062468.7453182, "bot": "momentum-tp", "symbol": "PAXGUSDT", "action": "buy", "price": 4155.46, "usd": 1.3, "reason": "10-bar average is 0.13% above the 50-bar -- uptrend", "strength_pct": 2.6}
-{"ts": 1792093975.0450804, "bot": "breakout-20", "symbol": "PAXGUSDT", "action": "buy", "price": 4172.4, "usd": 29.62, "reason": "Broke above its 20-bar high by 0.31%", "strength_pct": 59.4}
 {"ts": 1792093975.0455856, "bot": "breakout-50", "symbol": "PAXGUSDT", "action": "buy", "price": 4172.4, "usd": 27.17, "reason": "Broke above its 50-bar high by 0.15%", "strength_pct": 54.5}
 {"ts": 1792095280.937114, "bot": "momentum-5/20", "symbol": "XAUTUSDT", "action": "buy", "price": 4169.9, "usd": 2.33, "reason": "5-bar average is 0.23% above the 20-bar -- uptrend", "strength_pct": 4.7}
 {"ts": 1792095280.9374733, "bot": "momentum-10/50", "symbol": "XAUTUSDT", "action": "buy", "price": 4169.9, "usd": 3.62, "reason": "10-bar average is 0.36% above the 50-bar -- uptrend", "strength_pct": 7.2}
@@ -298,3 +294,7 @@
 {"ts": 1797062139.1734586, "bot": "vol-momentum", "symbol": "PAXGUSDT", "action": "buy", "price": 3707.99, "usd": 1.9, "reason": "10-bar average is 0.19% above the 50-bar -- uptrend; volatility 0.30% vs 2.00% target -> sizing at 100% (moved -0.1%)", "strength_pct": 3.8}
 {"ts": 1797062139.1738558, "bot": "momentum-tp", "symbol": "PAXGUSDT", "action": "buy", "price": 3707.99, "usd": 1.9, "reason": "10-bar average is 0.19% above the 50-bar -- uptrend", "strength_pct": 3.8}
 {"ts": 1797156607.672211, "bot": "momentum-5/20", "symbol": "PAXGUSDT", "action": "sell", "price": 3704.1, "pnl": 0.04, "reason": "5-bar average dropped below the 20-bar -- trend over", "strength_pct": 50.0}
+{"ts": 1797213094.1317685, "bot": "momentum-10/50", "symbol": "PAXGUSDT", "action": "sell", "price": 3690.01, "pnl": -0.01, "reason": "10-bar average dropped below the 50-bar -- trend over", "strength_pct": 50.0}
+{"ts": 1797213094.1321962, "bot": "meanrev-35", "symbol": "PAXGUSDT", "action": "buy", "price": 3690.01, "usd": 22.32, "reason": "RSI 33 -- oversold below 35", "strength_pct": 44.9}
+{"ts": 1797213094.1327229, "bot": "vol-momentum", "symbol": "PAXGUSDT", "action": "sell", "price": 3690.01, "pnl": -0.01, "reason": "10-bar average dropped below the 50-bar -- trend over", "strength_pct": 50.0}
+{"ts": 1797213094.1332192, "bot": "momentum-tp", "symbol": "PAXGUSDT", "action": "sell", "price": 3690.01, "pnl": -0.01, "reason": "10-bar average dropped below the 50-bar -- trend over", "strength_pct": 50.0}
