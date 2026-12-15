@@ -266,3 +266,4 @@
 {"ts": 1797062140.8227963, "bot": "risky-meanrev-20", "symbol": "NVDA", "action": "sell", "price": 127.53, "pnl": 1.55, "reason": "RSI recovered to 51 -- back to normal", "strength_pct": 50.0}
 {"ts": 1797213096.7310574, "bot": "breakout-20", "symbol": "AAPL", "action": "sell", "price": 338.65, "pnl": -0.85, "reason": "Fell below the 10-bar low -- breakout failed", "strength_pct": 50.0}
 {"ts": 1797213096.7314808, "bot": "breakout-50", "symbol": "AAPL", "action": "sell", "price": 338.65, "pnl": -0.21, "reason": "Fell below the 20-bar low -- breakout failed", "strength_pct": 50.0}
+{"ts": 1797339640.1304677, "bot": "risky-meanrev-20", "symbol": "NVDA", "action": "buy", "price": 123.62, "usd": 91.09, "reason": "RSI 19 -- oversold below 20", "strength_pct": 46.9}

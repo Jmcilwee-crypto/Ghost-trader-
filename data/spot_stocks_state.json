@@ -449,7 +449,7 @@
           }
         ],
         "peak_equity": 1003.4718748914556,
-        "max_drawdown": 0.014282132273225077,
+        "max_drawdown": 0.01558862051625081,
         "fee_rate": 0.0,
         "fees_paid": 0.0
       }
@@ -601,7 +601,7 @@
           }
         ],
         "peak_equity": 1005.2648755715616,
-        "max_drawdown": 0.016960923004089246,
+        "max_drawdown": 0.01840619959878801,
         "fee_rate": 0.0,
         "fees_paid": 0.0
       }
@@ -749,7 +749,7 @@
           }
         ],
         "peak_equity": 1000.2736344163451,
-        "max_drawdown": 0.01977307632998082,
+        "max_drawdown": 0.02130301225501246,
         "fee_rate": 0.0,
         "fees_paid": 0.0
       }
@@ -1740,7 +1740,7 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 895.5446633580569,
+        "cash": 804.4550317588319,
         "positions": {
           "MSFT": {
             "market_id": "MSFT",
@@ -1750,6 +1750,16 @@
             "shares": 0.17138418513119355,
             "avg_price": 467.11,
             "opened_at": 1796398968.6628666,
+            "stance": "mean_reversion"
+          },
+          "NVDA": {
+            "market_id": "NVDA",
+            "token_id": "NVDA",
+            "outcome": "long",
+            "title": "NVDA",
+            "shares": 0.7368518977449043,
+            "avg_price": 123.62,
+            "opened_at": 1797339640.1303828,
             "stance": "mean_reversion"
           }
         },
@@ -2246,11 +2256,11 @@
     }
   },
   "prices": {
-    "MSFT": 439.91,
-    "NVDA": 127.53,
+    "NVDA": 123.62,
     "TTWO": 231.96,
     "SPY": 721.14,
-    "AAPL": 338.65
+    "AAPL": 338.65,
+    "MSFT": 439.91
   },
   "bars": {
     "AAPL": [
@@ -2560,7 +2570,6 @@
       231.96
     ],
     "NVDA": [
-      208.76,
       206.84,
       196.51,
       197.01,
@@ -2659,7 +2668,8 @@
       129.86,
       132.82,
       125.57,
-      127.53
+      127.53,
+      123.62
     ],
     "MSFT": [
       381.58,
@@ -2774,6 +2784,6 @@
     "note": null
   },
   "scorecard": {},
-  "last_seen_ts": 1797265915.7433462,
+  "last_seen_ts": 1797339640.1353214,
   "seen_hashes": []
 }

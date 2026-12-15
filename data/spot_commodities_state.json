@@ -9,8 +9,19 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 999.4257864151659,
-        "positions": {},
+        "cash": 994.7734692660716,
+        "positions": {
+          "PAXGUSDT": {
+            "market_id": "PAXGUSDT",
+            "token_id": "PAXGUSDT",
+            "outcome": "long",
+            "title": "PAXGUSDT",
+            "shares": 0.0012599770736888367,
+            "avg_price": 3688.69,
+            "opened_at": 1797339621.7236974,
+            "stance": "momentum"
+          }
+        },
         "closed_trades": [
           {
             "market_id": "PAXGUSDT",
@@ -744,7 +755,7 @@
         "peak_equity": 1000.0655635321914,
         "max_drawdown": 0.0006801349898114411,
         "fee_rate": 0.001,
-        "fees_paid": 0.2963859609339804
+        "fees_paid": 0.30103827808307476
       }
     },
     "momentum-10/50": {
@@ -2478,7 +2489,7 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 922.2364984622113,
+        "cash": 944.506387225583,
         "positions": {
           "XAUTUSDT": {
             "market_id": "XAUTUSDT",
@@ -2488,16 +2499,6 @@
             "shares": 0.012803519797797584,
             "avg_price": 3886.52,
             "opened_at": 1793400160.5965042,
-            "stance": "mean_reversion"
-          },
-          "PAXGUSDT": {
-            "market_id": "PAXGUSDT",
-            "token_id": "PAXGUSDT",
-            "outcome": "long",
-            "title": "PAXGUSDT",
-            "shares": 0.006043386932573893,
-            "avg_price": 3690.01,
-            "opened_at": 1797213094.132164,
             "stance": "mean_reversion"
           }
         },
@@ -3117,12 +3118,26 @@
             "reason": "RSI recovered to 64 -- back to normal",
             "pnl": 0.8501862689757008,
             "stance": "mean_reversion"
+          },
+          {
+            "market_id": "PAXGUSDT",
+            "token_id": "PAXGUSDT",
+            "outcome": "long",
+            "title": "PAXGUSDT",
+            "shares": 0.006043386932573893,
+            "avg_price": 3690.01,
+            "exit_price": 3688.69,
+            "opened_at": 1797213094.132164,
+            "closed_at": 1797339621.7242382,
+            "reason": "RSI recovered to 74 -- back to normal",
+            "pnl": -0.030269451695314847,
+            "stance": "mean_reversion"
           }
         ],
         "peak_equity": 1000.0,
         "max_drawdown": 0.008415810829095562,
         "fee_rate": 0.001,
-        "fees_paid": 2.595538764940287
+        "fees_paid": 2.617830945884603
       }
     },
     "breakout-20": {
@@ -3134,8 +3149,19 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 998.156196237337,
-        "positions": {},
+        "cash": 973.1576411483035,
+        "positions": {
+          "PAXGUSDT": {
+            "market_id": "PAXGUSDT",
+            "token_id": "PAXGUSDT",
+            "outcome": "long",
+            "title": "PAXGUSDT",
+            "shares": 0.006770305049745164,
+            "avg_price": 3688.69,
+            "opened_at": 1797339621.7247264,
+            "stance": "breakout"
+          }
+        },
         "closed_trades": [
           {
             "market_id": "XAUTUSDT",
@@ -3547,7 +3573,7 @@
         "peak_equity": 1000.0,
         "max_drawdown": 0.0032020922696870003,
         "fee_rate": 0.001,
-        "fees_paid": 1.5198452971980103
+        "fees_paid": 1.5448438522870438
       }
     },
     "breakout-50": {
@@ -4878,31 +4904,11 @@
     }
   },
   "prices": {
-    "XAUTUSDT": 3886.52,
-    "PAXGUSDT": 3653.2
+    "PAXGUSDT": 3688.69,
+    "XAUTUSDT": 3886.52
   },
   "bars": {
     "PAXGUSDT": [
-      3759.92,
-      3752.88,
-      3748.44,
-      3765.06,
-      3755.59,
-      3749.61,
-      3747.28,
-      3745.75,
-      3741.08,
-      3739.2,
-      3737.81,
-      3738.03,
-      3729.84,
-      3740.72,
-      3722.88,
-      3731.35,
-      3754.7,
-      3757.21,
-      3735.28,
-      3729.06,
       3739.57,
       3755.73,
       3760.44,
@@ -5032,7 +5038,27 @@
       3685.69,
       3663.97,
       3649.97,
-      3653.2
+      3644.67,
+      3647.58,
+      3650.47,
+      3644.0,
+      3645.38,
+      3648.37,
+      3641.93,
+      3643.38,
+      3658.28,
+      3650.31,
+      3669.99,
+      3673.23,
+      3681.63,
+      3674.72,
+      3674.94,
+      3688.58,
+      3680.79,
+      3681.86,
+      3681.06,
+      3678.94,
+      3688.69
     ],
     "XAUTUSDT": [
       3990.52,
@@ -5194,9 +5220,9 @@
     "sources": {
       "PAXGUSDT": "coinbase"
     },
-    "last_error": null
+    "last_error": "coinbase: 404 Client Error: Not Found for url: https://api.exchange.coinbase.com/products/XAUT-USD/candles?granularity=3600"
   },
   "scorecard": {},
-  "last_seen_ts": 1797265887.7898648,
+  "last_seen_ts": 1797339621.7344768,
   "seen_hashes": []
 }
