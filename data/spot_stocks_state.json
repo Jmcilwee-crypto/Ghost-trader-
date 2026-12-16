@@ -9,7 +9,7 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 969.063038530085,
+        "cash": 993.0570874474963,
         "positions": {
           "IBM": {
             "market_id": "IBM",
@@ -19,16 +19,6 @@
             "shares": 0.019158620349914238,
             "avg_price": 234.02,
             "opened_at": 1789124715.258517,
-            "stance": "momentum"
-          },
-          "TTWO": {
-            "market_id": "TTWO",
-            "token_id": "TTWO",
-            "outcome": "long",
-            "title": "TTWO",
-            "shares": 0.11553374863930695,
-            "avg_price": 207.4,
-            "opened_at": 1794278544.9866378,
             "stance": "momentum"
           }
         },
@@ -199,6 +189,20 @@
             "closed_at": 1796759756.776898,
             "reason": "5-bar average dropped below the 20-bar -- trend over",
             "pnl": -0.019941454134362768,
+            "stance": "momentum"
+          },
+          {
+            "market_id": "TTWO",
+            "token_id": "TTWO",
+            "outcome": "long",
+            "title": "TTWO",
+            "shares": 0.11553374863930695,
+            "avg_price": 207.4,
+            "exit_price": 207.68,
+            "opened_at": 1794278544.9866378,
+            "closed_at": 1797442009.3176968,
+            "reason": "5-bar average dropped below the 20-bar -- trend over",
+            "pnl": 0.0323494496190051,
             "stance": "momentum"
           }
         ],
@@ -385,7 +389,7 @@
           }
         ],
         "peak_equity": 1009.5472366777366,
-        "max_drawdown": 0.01917891317522394,
+        "max_drawdown": 0.020211449022044744,
         "fee_rate": 0.0,
         "fees_paid": 0.0
       }
@@ -1083,7 +1087,7 @@
           }
         ],
         "peak_equity": 1008.010368084646,
-        "max_drawdown": 0.00959120919673856,
+        "max_drawdown": 0.00960844769000657,
         "fee_rate": 0.0,
         "fees_paid": 0.0
       }
@@ -1260,7 +1264,7 @@
         },
         "closed_trades": [],
         "peak_equity": 1007.1481383077012,
-        "max_drawdown": 0.03415075746799595,
+        "max_drawdown": 0.03956159640124855,
         "fee_rate": 0.0,
         "fees_paid": 0.0
       }
@@ -1559,18 +1563,8 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 933.9829309450475,
+        "cash": 954.8666707237281,
         "positions": {
-          "TTWO": {
-            "market_id": "TTWO",
-            "token_id": "TTWO",
-            "outcome": "long",
-            "title": "TTWO",
-            "shares": 0.10055729862615849,
-            "avg_price": 230.22,
-            "opened_at": 1795817418.7594423,
-            "stance": "momentum"
-          },
           "SPY": {
             "market_id": "SPY",
             "token_id": "SPY",
@@ -1763,6 +1757,20 @@
             "closed_at": 1796424248.98046,
             "reason": "5-bar average dropped below the 15-bar -- trend over",
             "pnl": -0.13245086306833587,
+            "stance": "momentum"
+          },
+          {
+            "market_id": "TTWO",
+            "token_id": "TTWO",
+            "outcome": "long",
+            "title": "TTWO",
+            "shares": 0.10055729862615849,
+            "avg_price": 230.22,
+            "exit_price": 207.68,
+            "opened_at": 1795817418.7594423,
+            "closed_at": 1797442009.3182316,
+            "reason": "Stop loss hit -- down -9.8% from entry",
+            "pnl": -2.2665615110336113,
             "stance": "momentum"
           }
         ],
@@ -2039,19 +2047,8 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 869.9487652256673,
-        "positions": {
-          "TTWO": {
-            "market_id": "TTWO",
-            "token_id": "TTWO",
-            "outcome": "long",
-            "title": "TTWO",
-            "shares": 0.573952874873515,
-            "avg_price": 207.4,
-            "opened_at": 1794278544.988059,
-            "stance": "momentum"
-          }
-        },
+        "cash": 989.1472982793989,
+        "positions": {},
         "closed_trades": [
           {
             "market_id": "MSFT",
@@ -2220,6 +2217,20 @@
             "reason": "5-bar average dropped below the 20-bar -- trend over",
             "pnl": -0.09990859084571113,
             "stance": "momentum"
+          },
+          {
+            "market_id": "TTWO",
+            "token_id": "TTWO",
+            "outcome": "long",
+            "title": "TTWO",
+            "shares": 0.573952874873515,
+            "avg_price": 207.4,
+            "exit_price": 207.68,
+            "opened_at": 1794278544.988059,
+            "closed_at": 1797442009.3186185,
+            "reason": "5-bar average dropped below the 20-bar -- trend over",
+            "pnl": 0.16070680496459033,
+            "stance": "momentum"
           }
         ],
         "peak_equity": 1006.089624999775,
@@ -2298,11 +2309,11 @@
     }
   },
   "prices": {
+    "TTWO": 207.68,
+    "SPY": 721.14,
     "AAPL": 327.68,
     "MSFT": 439.91,
-    "NVDA": 123.62,
-    "TTWO": 231.96,
-    "SPY": 721.14
+    "NVDA": 123.62
   },
   "bars": {
     "AAPL": [
@@ -2510,8 +2521,6 @@
       721.14
     ],
     "TTWO": [
-      230.25,
-      231.65,
       243.95,
       247.62,
       246.43,
@@ -2609,7 +2618,9 @@
       237.24,
       240.51,
       225.8,
-      231.96
+      231.96,
+      210.15,
+      207.68
     ],
     "NVDA": [
       206.84,
@@ -2826,6 +2837,6 @@
     "note": null
   },
   "scorecard": {},
-  "last_seen_ts": 1797402157.9353662,
+  "last_seen_ts": 1797442009.324752,
   "seen_hashes": []
 }

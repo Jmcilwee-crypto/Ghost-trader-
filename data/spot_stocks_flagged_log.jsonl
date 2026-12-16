@@ -273,3 +273,6 @@
 {"ts": 1797402157.9272015, "bot": "meanrev-35", "symbol": "AAPL", "action": "buy", "price": 327.68, "usd": 34.3, "reason": "RSI 24 -- oversold below 35", "strength_pct": 70.1}
 {"ts": 1797402157.9277112, "bot": "vol-momentum", "symbol": "AAPL", "action": "sell", "price": 327.68, "pnl": 0.04, "reason": "10-bar average dropped below the 50-bar -- trend over", "strength_pct": 50.0}
 {"ts": 1797402157.9283707, "bot": "momentum-tp", "symbol": "AAPL", "action": "sell", "price": 327.68, "pnl": 0.04, "reason": "10-bar average dropped below the 50-bar -- trend over", "strength_pct": 50.0}
+{"ts": 1797442009.3177848, "bot": "momentum-5/20", "symbol": "TTWO", "action": "sell", "price": 207.68, "pnl": 0.03, "reason": "5-bar average dropped below the 20-bar -- trend over", "strength_pct": 50.0}
+{"ts": 1797442009.318263, "bot": "risky-momentum-5/15", "symbol": "TTWO", "action": "sell", "price": 207.68, "pnl": -2.27, "reason": "Stop loss hit -- down -9.8% from entry", "strength_pct": 50.0}
+{"ts": 1797442009.3186479, "bot": "risky-nostop-5/20", "symbol": "TTWO", "action": "sell", "price": 207.68, "pnl": 0.16, "reason": "5-bar average dropped below the 20-bar -- trend over", "strength_pct": 50.0}
