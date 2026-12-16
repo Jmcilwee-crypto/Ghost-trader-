@@ -1,5 +1,3 @@
-{"ts": 1796119231.8496504, "bot": "vol-momentum", "symbol": "ETHUSDT", "action": "buy", "price": 1702.35, "usd": 19.5, "reason": "10-bar average is 1.95% above the 50-bar -- uptrend; volatility 0.63% vs 2.00% target -> sizing at 100% (moved +4.0%)", "strength_pct": 39.1}
-{"ts": 1796119231.8501096, "bot": "momentum-tp", "symbol": "ETHUSDT", "action": "buy", "price": 1702.35, "usd": 19.48, "reason": "10-bar average is 1.95% above the 50-bar -- uptrend", "strength_pct": 39.1}
 {"ts": 1796119231.8506203, "bot": "momentum-5/20", "symbol": "SOLUSDT", "action": "buy", "price": 73.45, "usd": 14.22, "reason": "5-bar average is 1.44% above the 20-bar -- uptrend", "strength_pct": 28.8}
 {"ts": 1796119231.8511183, "bot": "momentum-10/50", "symbol": "SOLUSDT", "action": "buy", "price": 73.45, "usd": 21.73, "reason": "10-bar average is 2.18% above the 50-bar -- uptrend", "strength_pct": 43.5}
 {"ts": 1796119231.85163, "bot": "momentum-20/100", "symbol": "SOLUSDT", "action": "buy", "price": 73.45, "usd": 9.75, "reason": "20-bar average is 0.98% above the 100-bar -- uptrend", "strength_pct": 19.6}
@@ -298,3 +296,5 @@
 {"ts": 1797339621.239532, "bot": "meanrev-25", "symbol": "XRPUSDT", "action": "sell", "price": 0.7564, "pnl": -0.81, "reason": "RSI recovered to 66 -- back to normal", "strength_pct": 50.0}
 {"ts": 1797339621.2398438, "bot": "meanrev-30", "symbol": "XRPUSDT", "action": "sell", "price": 0.7564, "pnl": -0.88, "reason": "RSI recovered to 66 -- back to normal", "strength_pct": 50.0}
 {"ts": 1797339621.2401762, "bot": "meanrev-35", "symbol": "XRPUSDT", "action": "sell", "price": 0.7564, "pnl": -0.91, "reason": "RSI recovered to 66 -- back to normal", "strength_pct": 50.0}
+{"ts": 1797402155.7495248, "bot": "momentum-5/20", "symbol": "ETHUSDT", "action": "buy", "price": 1401.57, "usd": 4.97, "reason": "5-bar average is 0.50% above the 20-bar -- uptrend", "strength_pct": 10.1}
+{"ts": 1797402155.7501276, "bot": "momentum-5/20", "symbol": "SOLUSDT", "action": "buy", "price": 55.4, "usd": 1.47, "reason": "5-bar average is 0.15% above the 20-bar -- uptrend", "strength_pct": 3.0}

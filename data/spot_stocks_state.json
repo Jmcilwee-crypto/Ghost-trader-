@@ -217,18 +217,8 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 939.3762688555573,
+        "cash": 950.5630195393761,
         "positions": {
-          "AAPL": {
-            "market_id": "AAPL",
-            "token_id": "AAPL",
-            "outcome": "long",
-            "title": "AAPL",
-            "shares": 0.034139253795833734,
-            "avg_price": 326.57,
-            "opened_at": 1789124946.83426,
-            "stance": "momentum"
-          },
           "TTWO": {
             "market_id": "TTWO",
             "token_id": "TTWO",
@@ -295,6 +285,20 @@
             "closed_at": 1795225902.2307556,
             "reason": "10-bar average dropped below the 50-bar -- trend over",
             "pnl": -0.8041588823003849,
+            "stance": "momentum"
+          },
+          {
+            "market_id": "AAPL",
+            "token_id": "AAPL",
+            "outcome": "long",
+            "title": "AAPL",
+            "shares": 0.034139253795833734,
+            "avg_price": 326.57,
+            "exit_price": 327.68,
+            "opened_at": 1789124946.83426,
+            "closed_at": 1797402157.9252517,
+            "reason": "10-bar average dropped below the 50-bar -- trend over",
+            "pnl": 0.037894571713376735,
             "stance": "momentum"
           }
         ],
@@ -395,7 +399,7 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 918.0560513437387,
+        "cash": 897.2579386517922,
         "positions": {
           "NVDA": {
             "market_id": "NVDA",
@@ -415,6 +419,16 @@
             "shares": 0.06438420844756171,
             "avg_price": 467.11,
             "opened_at": 1796398968.6624033,
+            "stance": "mean_reversion"
+          },
+          "AAPL": {
+            "market_id": "AAPL",
+            "token_id": "AAPL",
+            "outcome": "long",
+            "title": "AAPL",
+            "shares": 0.06347080289290297,
+            "avg_price": 327.68,
+            "opened_at": 1797402157.9258952,
             "stance": "mean_reversion"
           }
         },
@@ -463,7 +477,7 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 921.0812215055292,
+        "cash": 892.2559674898504,
         "positions": {
           "NVDA": {
             "market_id": "NVDA",
@@ -483,6 +497,16 @@
             "shares": 0.04488548954972299,
             "avg_price": 441.6,
             "opened_at": 1797003953.446709,
+            "stance": "mean_reversion"
+          },
+          "AAPL": {
+            "market_id": "AAPL",
+            "token_id": "AAPL",
+            "outcome": "long",
+            "title": "AAPL",
+            "shares": 0.08796769413964503,
+            "avg_price": 327.68,
+            "opened_at": 1797402157.9265578,
             "stance": "mean_reversion"
           }
         },
@@ -615,7 +639,7 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 863.0508071470817,
+        "cash": 828.7490258100731,
         "positions": {
           "SPY": {
             "market_id": "SPY",
@@ -645,6 +669,16 @@
             "shares": 0.1027732138890667,
             "avg_price": 450.0,
             "opened_at": 1796634621.3878975,
+            "stance": "mean_reversion"
+          },
+          "AAPL": {
+            "market_id": "AAPL",
+            "token_id": "AAPL",
+            "outcome": "long",
+            "title": "AAPL",
+            "shares": 0.10468072917788286,
+            "avg_price": 327.68,
+            "opened_at": 1797402157.9271636,
             "stance": "mean_reversion"
           }
         },
@@ -963,18 +997,8 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 959.9672610482214,
+        "cash": 971.1540117320402,
         "positions": {
-          "AAPL": {
-            "market_id": "AAPL",
-            "token_id": "AAPL",
-            "outcome": "long",
-            "title": "AAPL",
-            "shares": 0.034139253795833734,
-            "avg_price": 326.57,
-            "opened_at": 1789124946.835156,
-            "stance": "vol_scaled_momentum"
-          },
           "TTWO": {
             "market_id": "TTWO",
             "token_id": "TTWO",
@@ -1042,6 +1066,20 @@
             "reason": "10-bar average dropped below the 50-bar -- trend over",
             "pnl": -0.8041588823003849,
             "stance": "vol_scaled_momentum"
+          },
+          {
+            "market_id": "AAPL",
+            "token_id": "AAPL",
+            "outcome": "long",
+            "title": "AAPL",
+            "shares": 0.034139253795833734,
+            "avg_price": 326.57,
+            "exit_price": 327.68,
+            "opened_at": 1789124946.835156,
+            "closed_at": 1797402157.9276633,
+            "reason": "10-bar average dropped below the 50-bar -- trend over",
+            "pnl": 0.037894571713376735,
+            "stance": "vol_scaled_momentum"
           }
         ],
         "peak_equity": 1008.010368084646,
@@ -1060,18 +1098,8 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 939.3762688555573,
+        "cash": 950.5630195393761,
         "positions": {
-          "AAPL": {
-            "market_id": "AAPL",
-            "token_id": "AAPL",
-            "outcome": "long",
-            "title": "AAPL",
-            "shares": 0.034139253795833734,
-            "avg_price": 326.57,
-            "opened_at": 1789124946.8354719,
-            "stance": "momentum"
-          },
           "TTWO": {
             "market_id": "TTWO",
             "token_id": "TTWO",
@@ -1138,6 +1166,20 @@
             "closed_at": 1795225902.2323155,
             "reason": "10-bar average dropped below the 50-bar -- trend over",
             "pnl": -0.8041588823003849,
+            "stance": "momentum"
+          },
+          {
+            "market_id": "AAPL",
+            "token_id": "AAPL",
+            "outcome": "long",
+            "title": "AAPL",
+            "shares": 0.034139253795833734,
+            "avg_price": 326.57,
+            "exit_price": 327.68,
+            "opened_at": 1789124946.8354719,
+            "closed_at": 1797402157.9283364,
+            "reason": "10-bar average dropped below the 50-bar -- trend over",
+            "pnl": 0.037894571713376735,
             "stance": "momentum"
           }
         ],
@@ -1218,7 +1260,7 @@
         },
         "closed_trades": [],
         "peak_equity": 1007.1481383077012,
-        "max_drawdown": 0.033548884705918665,
+        "max_drawdown": 0.03415075746799595,
         "fee_rate": 0.0,
         "fees_paid": 0.0
       }
@@ -2256,16 +2298,14 @@
     }
   },
   "prices": {
+    "AAPL": 327.68,
+    "MSFT": 439.91,
     "NVDA": 123.62,
     "TTWO": 231.96,
-    "SPY": 721.14,
-    "AAPL": 338.65,
-    "MSFT": 439.91
+    "SPY": 721.14
   },
   "bars": {
     "AAPL": [
-      321.66,
-      333.02,
       336.91,
       340.08,
       338.19,
@@ -2363,7 +2403,9 @@
       354.05,
       352.27,
       341.43,
-      338.65
+      338.65,
+      332.67,
+      327.68
     ],
     "SPY": [
       743.29,
@@ -2784,6 +2826,6 @@
     "note": null
   },
   "scorecard": {},
-  "last_seen_ts": 1797339640.1353214,
+  "last_seen_ts": 1797402157.9353662,
   "seen_hashes": []
 }

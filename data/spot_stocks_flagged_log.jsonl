@@ -267,3 +267,9 @@
 {"ts": 1797213096.7310574, "bot": "breakout-20", "symbol": "AAPL", "action": "sell", "price": 338.65, "pnl": -0.85, "reason": "Fell below the 10-bar low -- breakout failed", "strength_pct": 50.0}
 {"ts": 1797213096.7314808, "bot": "breakout-50", "symbol": "AAPL", "action": "sell", "price": 338.65, "pnl": -0.21, "reason": "Fell below the 20-bar low -- breakout failed", "strength_pct": 50.0}
 {"ts": 1797339640.1304677, "bot": "risky-meanrev-20", "symbol": "NVDA", "action": "buy", "price": 123.62, "usd": 91.09, "reason": "RSI 19 -- oversold below 20", "strength_pct": 46.9}
+{"ts": 1797402157.9253635, "bot": "momentum-10/50", "symbol": "AAPL", "action": "sell", "price": 327.68, "pnl": 0.04, "reason": "10-bar average dropped below the 50-bar -- trend over", "strength_pct": 50.0}
+{"ts": 1797402157.925935, "bot": "meanrev-25", "symbol": "AAPL", "action": "buy", "price": 327.68, "usd": 20.8, "reason": "RSI 24 -- oversold below 25", "strength_pct": 42.1}
+{"ts": 1797402157.9265993, "bot": "meanrev-30", "symbol": "AAPL", "action": "buy", "price": 327.68, "usd": 28.83, "reason": "RSI 24 -- oversold below 30", "strength_pct": 58.4}
+{"ts": 1797402157.9272015, "bot": "meanrev-35", "symbol": "AAPL", "action": "buy", "price": 327.68, "usd": 34.3, "reason": "RSI 24 -- oversold below 35", "strength_pct": 70.1}
+{"ts": 1797402157.9277112, "bot": "vol-momentum", "symbol": "AAPL", "action": "sell", "price": 327.68, "pnl": 0.04, "reason": "10-bar average dropped below the 50-bar -- trend over", "strength_pct": 50.0}
+{"ts": 1797402157.9283707, "bot": "momentum-tp", "symbol": "AAPL", "action": "sell", "price": 327.68, "pnl": 0.04, "reason": "10-bar average dropped below the 50-bar -- trend over", "strength_pct": 50.0}
