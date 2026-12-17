@@ -277,3 +277,5 @@
 {"ts": 1797442009.318263, "bot": "risky-momentum-5/15", "symbol": "TTWO", "action": "sell", "price": 207.68, "pnl": -2.27, "reason": "Stop loss hit -- down -9.8% from entry", "strength_pct": 50.0}
 {"ts": 1797442009.3186479, "bot": "risky-nostop-5/20", "symbol": "TTWO", "action": "sell", "price": 207.68, "pnl": 0.16, "reason": "5-bar average dropped below the 20-bar -- trend over", "strength_pct": 50.0}
 {"ts": 1797477912.7954948, "bot": "breakout-50", "symbol": "TTWO", "action": "sell", "price": 201.58, "pnl": -3.75, "reason": "Fell below the 20-bar low -- breakout failed", "strength_pct": 50.0}
+{"ts": 1797502391.2494721, "bot": "risky-momentum-3/10", "symbol": "SPY", "action": "sell", "price": 696.15, "pnl": -0.67, "reason": "3-bar average dropped below the 10-bar -- trend over", "strength_pct": 50.0}
+{"ts": 1797502391.2498713, "bot": "risky-momentum-5/15", "symbol": "SPY", "action": "sell", "price": 696.15, "pnl": -1.72, "reason": "5-bar average dropped below the 15-bar -- trend over", "strength_pct": 50.0}

@@ -787,7 +787,7 @@
           }
         ],
         "peak_equity": 1000.2736344163451,
-        "max_drawdown": 0.021419176077979992,
+        "max_drawdown": 0.022192387141096045,
         "fee_rate": 0.0,
         "fees_paid": 0.0
       }
@@ -1267,7 +1267,7 @@
         },
         "closed_trades": [],
         "peak_equity": 1007.1481383077012,
-        "max_drawdown": 0.04108973374355857,
+        "max_drawdown": 0.042726818303894375,
         "fee_rate": 0.0,
         "fees_paid": 0.0
       }
@@ -1282,19 +1282,8 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 978.7772282534008,
-        "positions": {
-          "SPY": {
-            "market_id": "SPY",
-            "token_id": "SPY",
-            "outcome": "long",
-            "title": "SPY",
-            "shares": 0.018295602892367622,
-            "avg_price": 732.92,
-            "opened_at": 1796119242.48428,
-            "stance": "momentum"
-          }
-        },
+        "cash": 991.5137122069226,
+        "positions": {},
         "closed_trades": [
           {
             "market_id": "MSFT",
@@ -1547,10 +1536,24 @@
             "reason": "3-bar average dropped below the 10-bar -- trend over",
             "pnl": -0.24073907909077263,
             "stance": "momentum"
+          },
+          {
+            "market_id": "SPY",
+            "token_id": "SPY",
+            "outcome": "long",
+            "title": "SPY",
+            "shares": 0.018295602892367622,
+            "avg_price": 732.92,
+            "exit_price": 696.15,
+            "opened_at": 1796119242.48428,
+            "closed_at": 1797502391.249395,
+            "reason": "3-bar average dropped below the 10-bar -- trend over",
+            "pnl": -0.6727293183523564,
+            "stance": "momentum"
           }
         ],
         "peak_equity": 1006.4828311344118,
-        "max_drawdown": 0.014418439502691281,
+        "max_drawdown": 0.014872701713766326,
         "fee_rate": 0.0,
         "fees_paid": 0.0
       }
@@ -1566,19 +1569,8 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 954.8666707237281,
-        "positions": {
-          "SPY": {
-            "market_id": "SPY",
-            "token_id": "SPY",
-            "outcome": "long",
-            "title": "SPY",
-            "shares": 0.053826195021372654,
-            "avg_price": 728.08,
-            "opened_at": 1796474729.2973292,
-            "stance": "momentum"
-          }
-        },
+        "cash": 992.3377763878567,
+        "positions": {},
         "closed_trades": [
           {
             "market_id": "AAPL",
@@ -1775,10 +1767,24 @@
             "reason": "Stop loss hit -- down -9.8% from entry",
             "pnl": -2.2665615110336113,
             "stance": "momentum"
+          },
+          {
+            "market_id": "SPY",
+            "token_id": "SPY",
+            "outcome": "long",
+            "title": "SPY",
+            "shares": 0.053826195021372654,
+            "avg_price": 728.08,
+            "exit_price": 696.15,
+            "opened_at": 1796474729.2973292,
+            "closed_at": 1797502391.2498424,
+            "reason": "5-bar average dropped below the 15-bar -- trend over",
+            "pnl": -1.718670407032434,
+            "stance": "momentum"
           }
         ],
         "peak_equity": 1005.5468673719411,
-        "max_drawdown": 0.012901423809186949,
+        "max_drawdown": 0.01313622608024938,
         "fee_rate": 0.0,
         "fees_paid": 0.0
       }
@@ -2312,11 +2318,11 @@
     }
   },
   "prices": {
-    "TTWO": 201.58,
-    "SPY": 721.14,
+    "SPY": 696.15,
     "AAPL": 326.57,
     "MSFT": 439.91,
-    "NVDA": 123.62
+    "NVDA": 123.62,
+    "TTWO": 201.58
   },
   "bars": {
     "AAPL": [
@@ -2422,13 +2428,6 @@
       326.57
     ],
     "SPY": [
-      743.29,
-      742.09,
-      748.28,
-      747.41,
-      738.18,
-      738.93,
-      739.09,
       740.86,
       729.46,
       741.69,
@@ -2521,7 +2520,14 @@
       738.86,
       739.18,
       728.08,
-      721.14
+      721.14,
+      724.36,
+      724.75,
+      703.5,
+      705.29,
+      697.43,
+      688.57,
+      696.15
     ],
     "TTWO": [
       247.62,
@@ -2840,6 +2846,6 @@
     "note": null
   },
   "scorecard": {},
-  "last_seen_ts": 1797477912.8000715,
+  "last_seen_ts": 1797502391.2563722,
   "seen_hashes": []
 }
