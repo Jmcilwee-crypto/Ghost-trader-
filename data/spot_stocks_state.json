@@ -307,7 +307,7 @@
           }
         ],
         "peak_equity": 1008.2939220225483,
-        "max_drawdown": 0.010670781307453133,
+        "max_drawdown": 0.011705617037543645,
         "fee_rate": 0.0,
         "fees_paid": 0.0
       }
@@ -389,7 +389,7 @@
           }
         ],
         "peak_equity": 1009.5472366777366,
-        "max_drawdown": 0.02032794081016503,
+        "max_drawdown": 0.020942989052683735,
         "fee_rate": 0.0,
         "fees_paid": 0.0
       }
@@ -929,19 +929,8 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 954.2400116124437,
-        "positions": {
-          "TTWO": {
-            "market_id": "TTWO",
-            "token_id": "TTWO",
-            "outcome": "long",
-            "title": "TTWO",
-            "shares": 0.16254357148801923,
-            "avg_price": 224.64,
-            "opened_at": 1794391058.5412688,
-            "stance": "breakout"
-          }
-        },
+        "cash": 987.0055447529986,
+        "positions": {},
         "closed_trades": [
           {
             "market_id": "MSFT",
@@ -984,10 +973,24 @@
             "reason": "Fell below the 20-bar low -- breakout failed",
             "pnl": -0.20836549528768344,
             "stance": "breakout"
+          },
+          {
+            "market_id": "TTWO",
+            "token_id": "TTWO",
+            "outcome": "long",
+            "title": "TTWO",
+            "shares": 0.16254357148801923,
+            "avg_price": 224.64,
+            "exit_price": 201.58,
+            "opened_at": 1794391058.5412688,
+            "closed_at": 1797477912.7954168,
+            "reason": "Fell below the 20-bar low -- breakout failed",
+            "pnl": -3.748254758513717,
+            "stance": "breakout"
           }
         ],
         "peak_equity": 1000.1959166110237,
-        "max_drawdown": 0.01246929487568932,
+        "max_drawdown": 0.013187788151263567,
         "fee_rate": 0.0,
         "fees_paid": 0.0
       }
@@ -1087,7 +1090,7 @@
           }
         ],
         "peak_equity": 1008.010368084646,
-        "max_drawdown": 0.00960844769000657,
+        "max_drawdown": 0.01040017358109812,
         "fee_rate": 0.0,
         "fees_paid": 0.0
       }
@@ -1188,7 +1191,7 @@
           }
         ],
         "peak_equity": 1008.2939220225483,
-        "max_drawdown": 0.010670781307453133,
+        "max_drawdown": 0.011705617037543645,
         "fee_rate": 0.0,
         "fees_paid": 0.0
       }
@@ -1264,7 +1267,7 @@
         },
         "closed_trades": [],
         "peak_equity": 1007.1481383077012,
-        "max_drawdown": 0.039730338459668973,
+        "max_drawdown": 0.04108973374355857,
         "fee_rate": 0.0,
         "fees_paid": 0.0
       }
@@ -2309,11 +2312,11 @@
     }
   },
   "prices": {
+    "TTWO": 201.58,
+    "SPY": 721.14,
     "AAPL": 326.57,
     "MSFT": 439.91,
-    "NVDA": 123.62,
-    "TTWO": 207.68,
-    "SPY": 721.14
+    "NVDA": 123.62
   },
   "bars": {
     "AAPL": [
@@ -2521,7 +2524,6 @@
       721.14
     ],
     "TTWO": [
-      243.95,
       247.62,
       246.43,
       247.43,
@@ -2620,7 +2622,8 @@
       225.8,
       231.96,
       210.15,
-      207.68
+      207.68,
+      201.58
     ],
     "NVDA": [
       206.84,
@@ -2837,6 +2840,6 @@
     "note": null
   },
   "scorecard": {},
-  "last_seen_ts": 1797463743.7181869,
+  "last_seen_ts": 1797477912.8000715,
   "seen_hashes": []
 }
