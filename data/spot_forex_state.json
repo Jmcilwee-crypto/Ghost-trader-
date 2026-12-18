@@ -1813,11 +1813,11 @@
     }
   },
   "prices": {
-    "CHFUSD": 1.1515,
-    "EURUSD": 1.0711,
     "GBPUSD": 1.2774,
     "JPYUSD": 0.0062039,
-    "AUDUSD": 0.64404
+    "AUDUSD": 0.64404,
+    "CHFUSD": 1.1515,
+    "EURUSD": 1.0711
   },
   "bars": {
     "AUDUSD": [
@@ -2583,11 +2583,11 @@
   },
   "research": {
     "enabled": true,
-    "symbols_cached": 5,
-    "requests_made": 5,
-    "last_error": null
+    "symbols_cached": 0,
+    "requests_made": 0,
+    "last_error": "HTTPSConnectionPool(host='api.frankfurter.dev', port=443): Read timed out. (read timeout=12.0)"
   },
   "scorecard": {},
-  "last_seen_ts": 1797551962.4545271,
+  "last_seen_ts": 1797566822.2972322,
   "seen_hashes": []
 }
