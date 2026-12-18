@@ -1813,11 +1813,11 @@
     }
   },
   "prices": {
+    "EURUSD": 1.0711,
     "GBPUSD": 1.2774,
     "JPYUSD": 0.0062039,
     "AUDUSD": 0.64404,
-    "CHFUSD": 1.1515,
-    "EURUSD": 1.0711
+    "CHFUSD": 1.1518
   },
   "bars": {
     "AUDUSD": [
@@ -1973,7 +1973,6 @@
       0.64404
     ],
     "CHFUSD": [
-      1.2715,
       1.2796,
       1.2734,
       1.2714,
@@ -2122,7 +2121,8 @@
       1.1556,
       1.1515,
       1.1478,
-      1.1515
+      1.1515,
+      1.1518
     ],
     "EURUSD": [
       1.1595,
@@ -2583,11 +2583,11 @@
   },
   "research": {
     "enabled": true,
-    "symbols_cached": 5,
-    "requests_made": 5,
+    "symbols_cached": 1,
+    "requests_made": 1,
     "last_error": null
   },
   "scorecard": {},
-  "last_seen_ts": 1797589755.0845482,
+  "last_seen_ts": 1797611244.9447834,
   "seen_hashes": []
 }
