@@ -9,19 +9,8 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 998.3245904830052,
-        "positions": {
-          "PAXGUSDT": {
-            "market_id": "PAXGUSDT",
-            "token_id": "PAXGUSDT",
-            "outcome": "long",
-            "title": "PAXGUSDT",
-            "shares": 0.0002854088262615489,
-            "avg_price": 3632.77,
-            "opened_at": 1797670125.4091773,
-            "stance": "momentum"
-          }
-        },
+        "cash": 999.3608316263953,
+        "positions": {},
         "closed_trades": [
           {
             "market_id": "PAXGUSDT",
@@ -778,12 +767,26 @@
             "reason": "5-bar average dropped below the 20-bar -- trend over",
             "pnl": -0.011194171056096183,
             "stance": "momentum"
+          },
+          {
+            "market_id": "PAXGUSDT",
+            "token_id": "PAXGUSDT",
+            "outcome": "long",
+            "title": "PAXGUSDT",
+            "shares": 0.0002854088262615489,
+            "avg_price": 3632.77,
+            "exit_price": 3634.36,
+            "opened_at": 1797670125.4091773,
+            "closed_at": 1797716986.864749,
+            "reason": "5-bar average dropped below the 20-bar -- trend over",
+            "pnl": -0.0005834783880559761,
+            "stance": "momentum"
           }
         ],
         "peak_equity": 1000.0655635321914,
-        "max_drawdown": 0.0007041022639766355,
+        "max_drawdown": 0.0007046857041122057,
         "fee_rate": 0.001,
-        "fees_paid": 0.31511765260065044
+        "fees_paid": 0.3161549310224624
       }
     },
     "momentum-10/50": {
@@ -5089,14 +5092,11 @@
     }
   },
   "prices": {
-    "PAXGUSDT": 3633.02,
+    "PAXGUSDT": 3634.36,
     "XAUTUSDT": 3886.52
   },
   "bars": {
     "PAXGUSDT": [
-      3706.12,
-      3704.75,
-      3705.24,
       3706.08,
       3703.99,
       3704.36,
@@ -5243,7 +5243,10 @@
       3635.54,
       3635.25,
       3635.24,
-      3633.02
+      3633.02,
+      3632.77,
+      3632.63,
+      3634.36
     ],
     "XAUTUSDT": [
       3990.52,
@@ -5408,6 +5411,6 @@
     "last_error": "coinbase: 404 Client Error: Not Found for url: https://api.exchange.coinbase.com/products/XAUT-USD/candles?granularity=3600"
   },
   "scorecard": {},
-  "last_seen_ts": 1797706639.145006,
+  "last_seen_ts": 1797716986.880484,
   "seen_hashes": []
 }
