@@ -1,7 +1,3 @@
-{"ts": 1796683610.5391867, "bot": "momentum-20/100", "symbol": "BTCUSDT", "action": "buy", "price": 47874.54, "usd": 12.55, "reason": "20-bar average is 1.26% above the 100-bar -- uptrend", "strength_pct": 25.3}
-{"ts": 1796683610.5395696, "bot": "momentum-5/20", "symbol": "ETHUSDT", "action": "sell", "price": 1456.71, "pnl": 1.05, "reason": "5-bar average dropped below the 20-bar -- trend over", "strength_pct": 50.0}
-{"ts": 1796683610.539921, "bot": "momentum-20/100", "symbol": "ETHUSDT", "action": "buy", "price": 1456.71, "usd": 11.36, "reason": "20-bar average is 1.14% above the 100-bar -- uptrend", "strength_pct": 22.9}
-{"ts": 1796683610.540325, "bot": "meanrev-35", "symbol": "ETHUSDT", "action": "buy", "price": 1456.71, "usd": 24.56, "reason": "RSI 31 -- oversold below 35", "strength_pct": 52.2}
 {"ts": 1796683610.5406833, "bot": "momentum-5/20", "symbol": "SOLUSDT", "action": "sell", "price": 59.38, "pnl": 0.07, "reason": "5-bar average dropped below the 20-bar -- trend over", "strength_pct": 50.0}
 {"ts": 1796683610.5410204, "bot": "momentum-10/50", "symbol": "SOLUSDT", "action": "sell", "price": 59.38, "pnl": -1.67, "reason": "10-bar average dropped below the 50-bar -- trend over", "strength_pct": 50.0}
 {"ts": 1796683610.541353, "bot": "meanrev-25", "symbol": "SOLUSDT", "action": "buy", "price": 59.38, "usd": 32.64, "reason": "RSI 18 -- oversold below 25", "strength_pct": 68.1}
@@ -298,3 +294,7 @@
 {"ts": 1797670125.1106575, "bot": "breakout-20", "symbol": "ETHUSDT", "action": "buy", "price": 1575.14, "usd": 24.75, "reason": "Broke above its 20-bar high by 0.03%", "strength_pct": 51.0}
 {"ts": 1797670125.111036, "bot": "breakout-20", "symbol": "SOLUSDT", "action": "buy", "price": 60.41, "usd": 30.55, "reason": "Broke above its 20-bar high by 0.43%", "strength_pct": 63.0}
 {"ts": 1797670125.11158, "bot": "breakout-50", "symbol": "SOLUSDT", "action": "buy", "price": 60.41, "usd": 30.52, "reason": "Broke above its 50-bar high by 0.43%", "strength_pct": 63.0}
+{"ts": 1797691648.2383184, "bot": "breakout-20", "symbol": "BNBUSDT", "action": "buy", "price": 456.65, "usd": 26.64, "reason": "Broke above its 20-bar high by 0.16%", "strength_pct": 54.9}
+{"ts": 1797691648.2387357, "bot": "breakout-50", "symbol": "BNBUSDT", "action": "buy", "price": 456.65, "usd": 26.62, "reason": "Broke above its 50-bar high by 0.16%", "strength_pct": 54.9}
+{"ts": 1797691648.2394588, "bot": "breakout-20", "symbol": "BTCUSDT", "action": "buy", "price": 47331.19, "usd": 26.25, "reason": "Broke above its 20-bar high by 0.14%", "strength_pct": 54.1}
+{"ts": 1797691648.2399209, "bot": "breakout-50", "symbol": "BTCUSDT", "action": "buy", "price": 47331.19, "usd": 26.23, "reason": "Broke above its 50-bar high by 0.14%", "strength_pct": 54.1}
