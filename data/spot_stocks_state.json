@@ -1292,7 +1292,7 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 977.056125085719,
+        "cash": 877.9047538650268,
         "positions": {
           "SPY": {
             "market_id": "SPY",
@@ -1302,6 +1302,16 @@
             "shares": 0.019875977290316888,
             "avg_price": 727.39,
             "opened_at": 1797716987.532403,
+            "stance": "momentum"
+          },
+          "NVDA": {
+            "market_id": "NVDA",
+            "token_id": "NVDA",
+            "outcome": "long",
+            "title": "NVDA",
+            "shares": 0.7021057302130879,
+            "avg_price": 141.22,
+            "opened_at": 1797795660.2878873,
             "stance": "momentum"
           }
         },
@@ -1907,8 +1917,19 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 965.9335028638262,
-        "positions": {},
+        "cash": 869.3401525774436,
+        "positions": {
+          "NVDA": {
+            "market_id": "NVDA",
+            "token_id": "NVDA",
+            "outcome": "long",
+            "title": "NVDA",
+            "shares": 0.6839920003284423,
+            "avg_price": 141.22,
+            "opened_at": 1797795660.2883866,
+            "stance": "breakout"
+          }
+        },
         "closed_trades": [
           {
             "market_id": "AAPL",
@@ -2343,11 +2364,11 @@
     }
   },
   "prices": {
-    "MSFT": 452.15,
-    "NVDA": 137.77,
+    "NVDA": 141.22,
     "TTWO": 210.01,
     "SPY": 727.39,
-    "AAPL": 337.76
+    "AAPL": 337.76,
+    "MSFT": 452.15
   },
   "bars": {
     "AAPL": [
@@ -2657,7 +2678,6 @@
       210.01
     ],
     "NVDA": [
-      190.01,
       195.04,
       200.75,
       206.64,
@@ -2756,7 +2776,8 @@
       123.62,
       119.22,
       123.28,
-      137.77
+      137.77,
+      141.22
     ],
     "MSFT": [
       451.1,
@@ -2871,6 +2892,6 @@
     "note": null
   },
   "scorecard": {},
-  "last_seen_ts": 1797781816.9896545,
+  "last_seen_ts": 1797795660.2963748,
   "seen_hashes": []
 }
