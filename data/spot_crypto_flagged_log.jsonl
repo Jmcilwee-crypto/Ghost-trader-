@@ -1,4 +1,3 @@
-{"ts": 1796949538.7338643, "bot": "breakout-20", "symbol": "XRPUSDT", "action": "sell", "price": 0.7767, "pnl": -1.06, "reason": "Fell below the 10-bar low -- breakout failed", "strength_pct": 50.0}
 {"ts": 1796949538.7341578, "bot": "breakout-50", "symbol": "XRPUSDT", "action": "sell", "price": 0.7767, "pnl": -1.05, "reason": "Fell below the 20-bar low -- breakout failed", "strength_pct": 50.0}
 {"ts": 1796949538.7344604, "bot": "vol-momentum", "symbol": "XRPUSDT", "action": "sell", "price": 0.7767, "pnl": -0.82, "reason": "10-bar average dropped below the 50-bar -- trend over", "strength_pct": 50.0}
 {"ts": 1796949538.7347457, "bot": "momentum-tp", "symbol": "XRPUSDT", "action": "sell", "price": 0.7767, "pnl": -0.82, "reason": "10-bar average dropped below the 50-bar -- trend over", "strength_pct": 50.0}
@@ -298,3 +297,4 @@
 {"ts": 1797912822.743538, "bot": "meanrev-35", "symbol": "BTCUSDT", "action": "sell", "price": 45796.16, "pnl": -0.47, "reason": "RSI recovered to 69 -- back to normal", "strength_pct": 50.0}
 {"ts": 1797939297.0913413, "bot": "momentum-5/20", "symbol": "SOLUSDT", "action": "sell", "price": 57.69, "pnl": -0.03, "reason": "5-bar average dropped below the 20-bar -- trend over", "strength_pct": 50.0}
 {"ts": 1797939297.092149, "bot": "momentum-5/20", "symbol": "ETHUSDT", "action": "sell", "price": 1474.41, "pnl": -0.14, "reason": "5-bar average dropped below the 20-bar -- trend over", "strength_pct": 50.0}
+{"ts": 1797963329.9167426, "bot": "meanrev-35", "symbol": "XRPUSDT", "action": "buy", "price": 0.7362, "usd": 21.5, "reason": "RSI 33 -- oversold below 35", "strength_pct": 45.3}

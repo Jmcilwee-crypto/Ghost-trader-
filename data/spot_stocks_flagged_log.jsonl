@@ -284,3 +284,4 @@
 {"ts": 1797716987.5324605, "bot": "risky-momentum-3/10", "symbol": "SPY", "action": "buy", "price": 727.39, "usd": 14.46, "reason": "3-bar average is 0.49% above the 10-bar -- uptrend", "strength_pct": 9.7}
 {"ts": 1797795660.287958, "bot": "risky-momentum-3/10", "symbol": "NVDA", "action": "buy", "price": 141.22, "usd": 99.15, "reason": "3-bar average is 3.80% above the 10-bar -- uptrend", "strength_pct": 76.1}
 {"ts": 1797795660.2884266, "bot": "risky-breakout-10", "symbol": "NVDA", "action": "buy", "price": 141.22, "usd": 96.59, "reason": "Broke above its 10-bar high by 1.74%", "strength_pct": 100.0}
+{"ts": 1797963332.7389505, "bot": "risky-momentum-3/10", "symbol": "MSFT", "action": "buy", "price": 458.76, "usd": 41.03, "reason": "3-bar average is 1.38% above the 10-bar -- uptrend", "strength_pct": 27.6}
