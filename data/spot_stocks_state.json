@@ -1292,7 +1292,7 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 836.8789132368391,
+        "cash": 805.9236460909601,
         "positions": {
           "SPY": {
             "market_id": "SPY",
@@ -1322,6 +1322,16 @@
             "shares": 0.08942767597041516,
             "avg_price": 458.76,
             "opened_at": 1797963332.7388675,
+            "stance": "momentum"
+          },
+          "AAPL": {
+            "market_id": "AAPL",
+            "token_id": "AAPL",
+            "outcome": "long",
+            "title": "AAPL",
+            "shares": 0.09063438292990299,
+            "avg_price": 341.54,
+            "opened_at": 1798047202.0494545,
             "stance": "momentum"
           }
         },
@@ -2385,15 +2395,14 @@
     }
   },
   "prices": {
+    "AAPL": 341.54,
     "MSFT": 458.91,
     "NVDA": 141.44,
     "TTWO": 209.97,
-    "SPY": 728.7,
-    "AAPL": 342.01
+    "SPY": 728.7
   },
   "bars": {
     "AAPL": [
-      308.91,
       303.42,
       309.38,
       311.0,
@@ -2492,7 +2501,8 @@
       326.57,
       328.73,
       337.76,
-      342.01
+      342.01,
+      341.54
     ],
     "SPY": [
       757.67,
@@ -2913,6 +2923,6 @@
     "note": null
   },
   "scorecard": {},
-  "last_seen_ts": 1798022058.42224,
+  "last_seen_ts": 1798047202.0567522,
   "seen_hashes": []
 }

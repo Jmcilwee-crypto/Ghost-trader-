@@ -1063,8 +1063,19 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 999.5571801195646,
-        "positions": {},
+        "cash": 995.6331759803295,
+        "positions": {
+          "AUDUSD": {
+            "market_id": "AUDUSD",
+            "token_id": "AUDUSD",
+            "outcome": "long",
+            "title": "AUDUSD",
+            "shares": 6.039159734629215,
+            "avg_price": 0.64963,
+            "opened_at": 1798047201.4647503,
+            "stance": "momentum"
+          }
+        },
         "closed_trades": [
           {
             "market_id": "JPYUSD",
@@ -1264,9 +1275,9 @@
           }
         ],
         "peak_equity": 999.9943640043593,
-        "max_drawdown": 0.00043718634877511876,
+        "max_drawdown": 0.0004379711540261647,
         "fee_rate": 0.0002,
-        "fees_paid": 0.03344303485224527
+        "fees_paid": 0.03422783568009227
       }
     },
     "risky-momentum-5/15": {
@@ -1813,15 +1824,14 @@
     }
   },
   "prices": {
-    "JPYUSD": 0.0061849,
-    "AUDUSD": 0.64953,
-    "CHFUSD": 1.1561,
-    "EURUSD": 1.069,
-    "GBPUSD": 1.2786
+    "EURUSD": 1.0678,
+    "GBPUSD": 1.2762,
+    "JPYUSD": 0.0061819,
+    "AUDUSD": 0.64963,
+    "CHFUSD": 1.1545
   },
   "bars": {
     "AUDUSD": [
-      0.71301,
       0.71191,
       0.71708,
       0.71738,
@@ -1970,10 +1980,10 @@
       0.64404,
       0.64685,
       0.64824,
-      0.64953
+      0.64953,
+      0.64963
     ],
     "CHFUSD": [
-      1.2714,
       1.2673,
       1.278,
       1.2759,
@@ -2122,10 +2132,10 @@
       1.1515,
       1.1518,
       1.1541,
-      1.1561
+      1.1561,
+      1.1545
     ],
     "EURUSD": [
-      1.1637,
       1.1617,
       1.1644,
       1.1646,
@@ -2274,10 +2284,10 @@
       1.0711,
       1.0704,
       1.0707,
-      1.069
+      1.069,
+      1.0678
     ],
     "GBPUSD": [
-      1.3435,
       1.3404,
       1.3427,
       1.3465,
@@ -2426,10 +2436,10 @@
       1.2774,
       1.2796,
       1.2786,
-      1.2786
+      1.2786,
+      1.2762
     ],
     "JPYUSD": [
-      0.0062726,
       0.0062713,
       0.0062788,
       0.0062701,
@@ -2578,16 +2588,17 @@
       0.0062039,
       0.0061919,
       0.0061872,
-      0.0061849
+      0.0061849,
+      0.0061819
     ]
   },
   "research": {
     "enabled": true,
-    "symbols_cached": 4,
-    "requests_made": 4,
-    "last_error": "HTTPSConnectionPool(host='api.frankfurter.dev', port=443): Read timed out. (read timeout=12.0)"
+    "symbols_cached": 5,
+    "requests_made": 5,
+    "last_error": null
   },
   "scorecard": {},
-  "last_seen_ts": 1798022058.1248877,
+  "last_seen_ts": 1798047201.4707716,
   "seen_hashes": []
 }
