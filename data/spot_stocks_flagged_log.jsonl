@@ -287,3 +287,5 @@
 {"ts": 1797963332.7389505, "bot": "risky-momentum-3/10", "symbol": "MSFT", "action": "buy", "price": 458.76, "usd": 41.03, "reason": "3-bar average is 1.38% above the 10-bar -- uptrend", "strength_pct": 27.6}
 {"ts": 1797980893.995798, "bot": "risky-momentum-5/15", "symbol": "SPY", "action": "buy", "price": 728.7, "usd": 12.73, "reason": "5-bar average is 0.32% above the 15-bar -- uptrend", "strength_pct": 6.4}
 {"ts": 1798047202.0495384, "bot": "risky-momentum-3/10", "symbol": "AAPL", "action": "buy", "price": 341.54, "usd": 30.96, "reason": "3-bar average is 1.04% above the 10-bar -- uptrend", "strength_pct": 20.8}
+{"ts": 1798063834.3051188, "bot": "risky-momentum-5/15", "symbol": "MSFT", "action": "buy", "price": 460.21, "usd": 43.47, "reason": "5-bar average is 1.10% above the 15-bar -- uptrend", "strength_pct": 21.9}
+{"ts": 1798063834.305508, "bot": "risky-breakout-10", "symbol": "MSFT", "action": "buy", "price": 460.21, "usd": 84.77, "reason": "Broke above its 10-bar high by 0.28%", "strength_pct": 58.5}

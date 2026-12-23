@@ -1620,7 +1620,7 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 979.6052239879302,
+        "cash": 936.1389151315583,
         "positions": {
           "SPY": {
             "market_id": "SPY",
@@ -1630,6 +1630,16 @@
             "shares": 0.017472968848533648,
             "avg_price": 728.7,
             "opened_at": 1797980893.9957342,
+            "stance": "momentum"
+          },
+          "MSFT": {
+            "market_id": "MSFT",
+            "token_id": "MSFT",
+            "outcome": "long",
+            "title": "MSFT",
+            "shares": 0.0944488578178916,
+            "avg_price": 460.21,
+            "opened_at": 1798063834.305038,
             "stance": "momentum"
           }
         },
@@ -1948,7 +1958,7 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 869.3401525774436,
+        "cash": 784.5686041865024,
         "positions": {
           "NVDA": {
             "market_id": "NVDA",
@@ -1958,6 +1968,16 @@
             "shares": 0.6839920003284423,
             "avg_price": 141.22,
             "opened_at": 1797795660.2883866,
+            "stance": "breakout"
+          },
+          "MSFT": {
+            "market_id": "MSFT",
+            "token_id": "MSFT",
+            "outcome": "long",
+            "title": "MSFT",
+            "shares": 0.18420188259912057,
+            "avg_price": 460.21,
+            "opened_at": 1798063834.3054864,
             "stance": "breakout"
           }
         },
@@ -2395,11 +2415,11 @@
     }
   },
   "prices": {
-    "AAPL": 341.54,
-    "MSFT": 458.91,
+    "MSFT": 460.21,
     "NVDA": 141.44,
     "TTWO": 209.97,
-    "SPY": 728.7
+    "SPY": 728.7,
+    "AAPL": 341.54
   },
   "bars": {
     "AAPL": [
@@ -2811,7 +2831,6 @@
       141.44
     ],
     "MSFT": [
-      487.65,
       492.81,
       487.46,
       499.86,
@@ -2910,7 +2929,8 @@
       439.2,
       452.15,
       458.76,
-      458.91
+      458.91,
+      460.21
     ]
   },
   "research": {
@@ -2923,6 +2943,6 @@
     "note": null
   },
   "scorecard": {},
-  "last_seen_ts": 1798047202.0567522,
+  "last_seen_ts": 1798063834.313298,
   "seen_hashes": []
 }
