@@ -292,3 +292,6 @@
 {"ts": 1798079530.7203774, "bot": "momentum-10/50", "symbol": "TTWO", "action": "sell", "price": 211.3, "pnl": 1.68, "reason": "10-bar average dropped below the 50-bar -- trend over", "strength_pct": 50.0}
 {"ts": 1798079530.720844, "bot": "vol-momentum", "symbol": "TTWO", "action": "sell", "price": 211.3, "pnl": 0.96, "reason": "10-bar average dropped below the 50-bar -- trend over", "strength_pct": 50.0}
 {"ts": 1798079530.7212515, "bot": "momentum-tp", "symbol": "TTWO", "action": "sell", "price": 211.3, "pnl": 1.68, "reason": "10-bar average dropped below the 50-bar -- trend over", "strength_pct": 50.0}
+{"ts": 1798103997.4695823, "bot": "momentum-5/20", "symbol": "SPY", "action": "buy", "price": 734.44, "usd": 9.62, "reason": "5-bar average is 0.96% above the 20-bar -- uptrend", "strength_pct": 19.3}
+{"ts": 1798103997.4701068, "bot": "risky-breakout-10", "symbol": "SPY", "action": "buy", "price": 734.44, "usd": 90.05, "reason": "Broke above its 10-bar high by 0.40%", "strength_pct": 62.1}
+{"ts": 1798103997.4707923, "bot": "risky-nostop-5/20", "symbol": "SPY", "action": "buy", "price": 734.44, "usd": 47.71, "reason": "5-bar average is 0.96% above the 20-bar -- uptrend", "strength_pct": 19.3}

@@ -9,7 +9,7 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 993.0570874474963,
+        "cash": 983.4346650766283,
         "positions": {
           "IBM": {
             "market_id": "IBM",
@@ -19,6 +19,16 @@
             "shares": 0.019158620349914238,
             "avg_price": 234.02,
             "opened_at": 1789124715.258517,
+            "stance": "momentum"
+          },
+          "SPY": {
+            "market_id": "SPY",
+            "token_id": "SPY",
+            "outcome": "long",
+            "title": "SPY",
+            "shares": 0.013101713374636385,
+            "avg_price": 734.44,
+            "opened_at": 1798103997.4695184,
             "stance": "momentum"
           }
         },
@@ -1967,7 +1977,7 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 784.5686041865024,
+        "cash": 694.5202475456578,
         "positions": {
           "NVDA": {
             "market_id": "NVDA",
@@ -1987,6 +1997,16 @@
             "shares": 0.18420188259912057,
             "avg_price": 460.21,
             "opened_at": 1798063834.3054864,
+            "stance": "breakout"
+          },
+          "SPY": {
+            "market_id": "SPY",
+            "token_id": "SPY",
+            "outcome": "long",
+            "title": "SPY",
+            "shares": 0.12260818670122087,
+            "avg_price": 734.44,
+            "opened_at": 1798103997.4700696,
             "stance": "breakout"
           }
         },
@@ -2162,8 +2182,19 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 989.1472982793989,
-        "positions": {},
+        "cash": 941.4400009141243,
+        "positions": {
+          "SPY": {
+            "market_id": "SPY",
+            "token_id": "SPY",
+            "outcome": "long",
+            "title": "SPY",
+            "shares": 0.06495737890811319,
+            "avg_price": 734.44,
+            "opened_at": 1798103997.4707146,
+            "stance": "momentum"
+          }
+        },
         "closed_trades": [
           {
             "market_id": "MSFT",
@@ -2424,11 +2455,11 @@
     }
   },
   "prices": {
-    "TTWO": 211.3,
-    "SPY": 728.7,
+    "SPY": 734.44,
     "AAPL": 341.54,
     "MSFT": 460.21,
-    "NVDA": 141.44
+    "NVDA": 141.44,
+    "TTWO": 211.3
   },
   "bars": {
     "AAPL": [
@@ -2534,7 +2565,6 @@
       341.54
     ],
     "SPY": [
-      757.67,
       771.33,
       769.79,
       768.56,
@@ -2633,7 +2663,8 @@
       719.14,
       727.39,
       731.48,
-      728.7
+      728.7,
+      734.44
     ],
     "TTWO": [
       240.22,
@@ -2952,6 +2983,6 @@
     "note": null
   },
   "scorecard": {},
-  "last_seen_ts": 1798079530.727779,
+  "last_seen_ts": 1798103997.476546,
   "seen_hashes": []
 }
