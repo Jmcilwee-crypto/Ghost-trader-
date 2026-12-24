@@ -9,18 +9,8 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 949.3861324436089,
+        "cash": 957.8050951634369,
         "positions": {
-          "ETHUSDT": {
-            "market_id": "ETHUSDT",
-            "token_id": "ETHUSDT",
-            "outcome": "long",
-            "title": "ETHUSDT",
-            "shares": 0.0013771807685990316,
-            "avg_price": 1529.73,
-            "opened_at": 1798063825.4946702,
-            "stance": "momentum"
-          },
           "SOLUSDT": {
             "market_id": "SOLUSDT",
             "token_id": "SOLUSDT",
@@ -29,16 +19,6 @@
             "shares": 0.10156934837251258,
             "avg_price": 59.08,
             "opened_at": 1798063825.4976313,
-            "stance": "momentum"
-          },
-          "BNBUSDT": {
-            "market_id": "BNBUSDT",
-            "token_id": "BNBUSDT",
-            "outcome": "long",
-            "title": "BNBUSDT",
-            "shares": 0.01371255988741132,
-            "avg_price": 454.58,
-            "opened_at": 1798063825.5010598,
             "stance": "momentum"
           },
           "XRPUSDT": {
@@ -4430,12 +4410,40 @@
             "reason": "5-bar average dropped below the 20-bar -- trend over",
             "pnl": 0.13763818728269062,
             "stance": "momentum"
+          },
+          {
+            "market_id": "ETHUSDT",
+            "token_id": "ETHUSDT",
+            "outcome": "long",
+            "title": "ETHUSDT",
+            "shares": 0.0013771807685990316,
+            "avg_price": 1529.73,
+            "exit_price": 1544.97,
+            "opened_at": 1798063825.4946702,
+            "closed_at": 1798147822.820389,
+            "reason": "5-bar average dropped below the 20-bar -- trend over",
+            "pnl": 0.018860531941386698,
+            "stance": "momentum"
+          },
+          {
+            "market_id": "BNBUSDT",
+            "token_id": "BNBUSDT",
+            "outcome": "long",
+            "title": "BNBUSDT",
+            "shares": 0.01371255988741132,
+            "avg_price": 454.58,
+            "exit_price": 459.41,
+            "opened_at": 1798063825.5010598,
+            "closed_at": 1798147822.8209274,
+            "reason": "5-bar average dropped below the 20-bar -- trend over",
+            "pnl": 0.05993197711832123,
+            "stance": "momentum"
           }
         ],
         "peak_equity": 1001.1086620565161,
         "max_drawdown": 0.016866287699821562,
         "fee_rate": 0.001,
-        "fees_paid": 3.352074147591886
+        "fees_paid": 3.360501537701824
       }
     },
     "momentum-10/50": {
@@ -21676,19 +21684,14 @@
     }
   },
   "prices": {
-    "XRPUSDT": 0.8145,
-    "BTCUSDT": 49792.62,
-    "ETHUSDT": 1580.38,
-    "SOLUSDT": 61.54,
-    "BNBUSDT": 468.6
+    "BTCUSDT": 48499.96,
+    "ETHUSDT": 1544.97,
+    "SOLUSDT": 60.27,
+    "BNBUSDT": 459.41,
+    "XRPUSDT": 0.7997
   },
   "bars": {
     "BNBUSDT": [
-      433.41,
-      433.2,
-      432.49,
-      429.57,
-      434.4,
       441.16,
       441.12,
       442.11,
@@ -21833,14 +21836,14 @@
       463.97,
       465.3,
       466.27,
-      468.6
+      468.51,
+      465.84,
+      460.9,
+      457.53,
+      459.15,
+      459.41
     ],
     "XRPUSDT": [
-      0.7614,
-      0.7593,
-      0.7565,
-      0.7503,
-      0.7604,
       0.7659,
       0.7655,
       0.7647,
@@ -21985,14 +21988,14 @@
       0.793,
       0.8108,
       0.8193,
-      0.8145
+      0.8181,
+      0.8165,
+      0.8032,
+      0.7972,
+      0.7996,
+      0.7997
     ],
     "BTCUSDT": [
-      44567.29,
-      44477.0,
-      44271.21,
-      44052.91,
-      44708.39,
       45317.86,
       45428.81,
       45615.53,
@@ -22137,14 +22140,14 @@
       48529.64,
       49007.96,
       49347.79,
-      49792.62
+      49762.67,
+      49581.93,
+      48659.44,
+      48332.69,
+      48566.77,
+      48499.96
     ],
     "ETHUSDT": [
-      1439.21,
-      1438.88,
-      1430.09,
-      1425.18,
-      1460.24,
       1495.47,
       1498.39,
       1494.84,
@@ -22289,14 +22292,14 @@
       1566.19,
       1573.24,
       1577.08,
-      1580.38
+      1581.01,
+      1572.29,
+      1545.04,
+      1532.71,
+      1544.56,
+      1544.97
     ],
     "SOLUSDT": [
-      55.36,
-      55.25,
-      55.12,
-      54.8,
-      55.52,
       56.25,
       56.82,
       57.31,
@@ -22441,7 +22444,12 @@
       60.42,
       61.0,
       61.33,
-      61.54
+      61.45,
+      61.12,
+      60.15,
+      59.75,
+      60.27,
+      60.27
     ]
   },
   "research": {
@@ -22449,15 +22457,15 @@
     "symbols_cached": 5,
     "requests_made": 10,
     "sources": {
-      "XRPUSDT": "coinbase",
       "BTCUSDT": "coinbase",
       "ETHUSDT": "coinbase",
       "SOLUSDT": "coinbase",
-      "BNBUSDT": "coinbase"
+      "BNBUSDT": "coinbase",
+      "XRPUSDT": "coinbase"
     },
     "last_error": null
   },
   "scorecard": {},
-  "last_seen_ts": 1798130389.3307343,
+  "last_seen_ts": 1798147822.8850973,
   "seen_hashes": []
 }

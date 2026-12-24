@@ -1,5 +1,3 @@
-{"ts": 1797118166.8620176, "bot": "vol-momentum", "symbol": "XRPUSDT", "action": "buy", "price": 0.7766, "usd": 5.5, "reason": "10-bar average is 0.56% above the 50-bar -- uptrend; volatility 0.29% vs 2.00% target -> sizing at 100% (moved -0.2%)", "strength_pct": 11.2}
-{"ts": 1797118166.862356, "bot": "momentum-tp", "symbol": "XRPUSDT", "action": "buy", "price": 0.7766, "usd": 5.5, "reason": "10-bar average is 0.56% above the 50-bar -- uptrend", "strength_pct": 11.2}
 {"ts": 1797118166.862763, "bot": "momentum-5/20", "symbol": "ETHUSDT", "action": "sell", "price": 1454.74, "pnl": -0.03, "reason": "5-bar average dropped below the 20-bar -- trend over", "strength_pct": 50.0}
 {"ts": 1797118166.8630764, "bot": "momentum-10/50", "symbol": "ETHUSDT", "action": "buy", "price": 1454.74, "usd": 7.55, "reason": "10-bar average is 0.77% above the 50-bar -- uptrend", "strength_pct": 15.3}
 {"ts": 1797118166.8634775, "bot": "momentum-20/100", "symbol": "ETHUSDT", "action": "buy", "price": 1454.74, "usd": 2.52, "reason": "20-bar average is 0.25% above the 100-bar -- uptrend", "strength_pct": 5.1}
@@ -298,3 +296,5 @@
 {"ts": 1798103995.2692397, "bot": "breakout-50", "symbol": "ETHUSDT", "action": "buy", "price": 1567.94, "usd": 26.36, "reason": "Broke above its 50-bar high by 0.15%", "strength_pct": 54.5}
 {"ts": 1798103995.269484, "bot": "breakout-20", "symbol": "SOLUSDT", "action": "buy", "price": 60.27, "usd": 27.16, "reason": "Broke above its 20-bar high by 0.20%", "strength_pct": 56.0}
 {"ts": 1798130389.2646422, "bot": "breakout-50", "symbol": "BTCUSDT", "action": "buy", "price": 49792.62, "usd": 37.28, "reason": "Broke above its 50-bar high by 0.90%", "strength_pct": 77.0}
+{"ts": 1798147822.8204443, "bot": "momentum-5/20", "symbol": "ETHUSDT", "action": "sell", "price": 1544.97, "pnl": 0.02, "reason": "5-bar average dropped below the 20-bar -- trend over", "strength_pct": 50.0}
+{"ts": 1798147822.820964, "bot": "momentum-5/20", "symbol": "BNBUSDT", "action": "sell", "price": 459.41, "pnl": 0.06, "reason": "5-bar average dropped below the 20-bar -- trend over", "strength_pct": 50.0}
