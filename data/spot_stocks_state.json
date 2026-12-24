@@ -221,19 +221,8 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 950.5630195393761,
-        "positions": {
-          "TTWO": {
-            "market_id": "TTWO",
-            "token_id": "TTWO",
-            "outcome": "long",
-            "title": "TTWO",
-            "shares": 0.2278410555148988,
-            "avg_price": 203.93,
-            "opened_at": 1794994066.243655,
-            "stance": "momentum"
-          }
-        },
+        "cash": 998.7058345696743,
+        "positions": {},
         "closed_trades": [
           {
             "market_id": "NVDA",
@@ -303,6 +292,20 @@
             "closed_at": 1797402157.9252517,
             "reason": "10-bar average dropped below the 50-bar -- trend over",
             "pnl": 0.037894571713376735,
+            "stance": "momentum"
+          },
+          {
+            "market_id": "TTWO",
+            "token_id": "TTWO",
+            "outcome": "long",
+            "title": "TTWO",
+            "shares": 0.2278410555148988,
+            "avg_price": 203.93,
+            "exit_price": 211.3,
+            "opened_at": 1794994066.243655,
+            "closed_at": 1798079530.7202954,
+            "reason": "10-bar average dropped below the 50-bar -- trend over",
+            "pnl": 1.6791885791447996,
             "stance": "momentum"
           }
         ],
@@ -1014,19 +1017,8 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 971.1540117320402,
-        "positions": {
-          "TTWO": {
-            "market_id": "TTWO",
-            "token_id": "TTWO",
-            "outcome": "long",
-            "title": "TTWO",
-            "shares": 0.13083080441005485,
-            "avg_price": 203.93,
-            "opened_at": 1794994066.244308,
-            "stance": "vol_scaled_momentum"
-          }
-        },
+        "cash": 998.7985607038848,
+        "positions": {},
         "closed_trades": [
           {
             "market_id": "NVDA",
@@ -1097,6 +1089,20 @@
             "reason": "10-bar average dropped below the 50-bar -- trend over",
             "pnl": 0.037894571713376735,
             "stance": "vol_scaled_momentum"
+          },
+          {
+            "market_id": "TTWO",
+            "token_id": "TTWO",
+            "outcome": "long",
+            "title": "TTWO",
+            "shares": 0.13083080441005485,
+            "avg_price": 203.93,
+            "exit_price": 211.3,
+            "opened_at": 1794994066.244308,
+            "closed_at": 1798079530.7208142,
+            "reason": "10-bar average dropped below the 50-bar -- trend over",
+            "pnl": 0.9642230285021043,
+            "stance": "vol_scaled_momentum"
           }
         ],
         "peak_equity": 1008.010368084646,
@@ -1115,19 +1121,8 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 950.5630195393761,
-        "positions": {
-          "TTWO": {
-            "market_id": "TTWO",
-            "token_id": "TTWO",
-            "outcome": "long",
-            "title": "TTWO",
-            "shares": 0.2278410555148988,
-            "avg_price": 203.93,
-            "opened_at": 1794994066.24467,
-            "stance": "momentum"
-          }
-        },
+        "cash": 998.7058345696743,
+        "positions": {},
         "closed_trades": [
           {
             "market_id": "NVDA",
@@ -1197,6 +1192,20 @@
             "closed_at": 1797402157.9283364,
             "reason": "10-bar average dropped below the 50-bar -- trend over",
             "pnl": 0.037894571713376735,
+            "stance": "momentum"
+          },
+          {
+            "market_id": "TTWO",
+            "token_id": "TTWO",
+            "outcome": "long",
+            "title": "TTWO",
+            "shares": 0.2278410555148988,
+            "avg_price": 203.93,
+            "exit_price": 211.3,
+            "opened_at": 1794994066.24467,
+            "closed_at": 1798079530.7212214,
+            "reason": "10-bar average dropped below the 50-bar -- trend over",
+            "pnl": 1.6791885791447996,
             "stance": "momentum"
           }
         ],
@@ -2415,11 +2424,11 @@
     }
   },
   "prices": {
-    "MSFT": 460.21,
-    "NVDA": 141.44,
-    "TTWO": 209.97,
+    "TTWO": 211.3,
     "SPY": 728.7,
-    "AAPL": 341.54
+    "AAPL": 341.54,
+    "MSFT": 460.21,
+    "NVDA": 141.44
   },
   "bars": {
     "AAPL": [
@@ -2627,8 +2636,6 @@
       728.7
     ],
     "TTWO": [
-      242.92,
-      245.15,
       240.22,
       234.91,
       232.47,
@@ -2726,7 +2733,9 @@
       201.58,
       205.49,
       210.01,
-      209.97
+      209.97,
+      212.19,
+      211.3
     ],
     "NVDA": [
       200.75,
@@ -2943,6 +2952,6 @@
     "note": null
   },
   "scorecard": {},
-  "last_seen_ts": 1798063834.313298,
+  "last_seen_ts": 1798079530.727779,
   "seen_hashes": []
 }

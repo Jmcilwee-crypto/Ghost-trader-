@@ -289,3 +289,6 @@
 {"ts": 1798047202.0495384, "bot": "risky-momentum-3/10", "symbol": "AAPL", "action": "buy", "price": 341.54, "usd": 30.96, "reason": "3-bar average is 1.04% above the 10-bar -- uptrend", "strength_pct": 20.8}
 {"ts": 1798063834.3051188, "bot": "risky-momentum-5/15", "symbol": "MSFT", "action": "buy", "price": 460.21, "usd": 43.47, "reason": "5-bar average is 1.10% above the 15-bar -- uptrend", "strength_pct": 21.9}
 {"ts": 1798063834.305508, "bot": "risky-breakout-10", "symbol": "MSFT", "action": "buy", "price": 460.21, "usd": 84.77, "reason": "Broke above its 10-bar high by 0.28%", "strength_pct": 58.5}
+{"ts": 1798079530.7203774, "bot": "momentum-10/50", "symbol": "TTWO", "action": "sell", "price": 211.3, "pnl": 1.68, "reason": "10-bar average dropped below the 50-bar -- trend over", "strength_pct": 50.0}
+{"ts": 1798079530.720844, "bot": "vol-momentum", "symbol": "TTWO", "action": "sell", "price": 211.3, "pnl": 0.96, "reason": "10-bar average dropped below the 50-bar -- trend over", "strength_pct": 50.0}
+{"ts": 1798079530.7212515, "bot": "momentum-tp", "symbol": "TTWO", "action": "sell", "price": 211.3, "pnl": 1.68, "reason": "10-bar average dropped below the 50-bar -- trend over", "strength_pct": 50.0}
