@@ -295,3 +295,6 @@
 {"ts": 1798103997.4695823, "bot": "momentum-5/20", "symbol": "SPY", "action": "buy", "price": 734.44, "usd": 9.62, "reason": "5-bar average is 0.96% above the 20-bar -- uptrend", "strength_pct": 19.3}
 {"ts": 1798103997.4701068, "bot": "risky-breakout-10", "symbol": "SPY", "action": "buy", "price": 734.44, "usd": 90.05, "reason": "Broke above its 10-bar high by 0.40%", "strength_pct": 62.1}
 {"ts": 1798103997.4707923, "bot": "risky-nostop-5/20", "symbol": "SPY", "action": "buy", "price": 734.44, "usd": 47.71, "reason": "5-bar average is 0.96% above the 20-bar -- uptrend", "strength_pct": 19.3}
+{"ts": 1798130392.064919, "bot": "momentum-5/20", "symbol": "NVDA", "action": "buy", "price": 140.81, "usd": 9.27, "reason": "5-bar average is 0.93% above the 20-bar -- uptrend", "strength_pct": 18.6}
+{"ts": 1798130392.0655348, "bot": "risky-momentum-5/15", "symbol": "NVDA", "action": "buy", "price": 140.81, "usd": 99.24, "reason": "5-bar average is 4.51% above the 15-bar -- uptrend", "strength_pct": 90.3}
+{"ts": 1798130392.0663943, "bot": "risky-nostop-5/20", "symbol": "NVDA", "action": "buy", "price": 140.81, "usd": 45.94, "reason": "5-bar average is 0.93% above the 20-bar -- uptrend", "strength_pct": 18.6}

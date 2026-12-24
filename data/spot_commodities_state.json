@@ -1399,8 +1399,19 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 999.6723514084381,
-        "positions": {},
+        "cash": 996.293047998531,
+        "positions": {
+          "PAXGUSDT": {
+            "market_id": "PAXGUSDT",
+            "token_id": "PAXGUSDT",
+            "outcome": "long",
+            "title": "PAXGUSDT",
+            "shares": 0.000935350766222743,
+            "avg_price": 3609.26,
+            "opened_at": 1798130389.6395192,
+            "stance": "momentum"
+          }
+        },
         "closed_trades": [
           {
             "market_id": "PAXGUSDT",
@@ -1670,9 +1681,9 @@
           }
         ],
         "peak_equity": 1000.017535646893,
-        "max_drawdown": 0.0003479319928857974,
+        "max_drawdown": 0.0003485574296847828,
         "fee_rate": 0.001,
-        "fees_paid": 0.09730076914633176
+        "fees_paid": 0.10068007255623877
       }
     },
     "meanrev-25": {
@@ -3426,19 +3437,8 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 971.3480504191103,
-        "positions": {
-          "PAXGUSDT": {
-            "market_id": "PAXGUSDT",
-            "token_id": "PAXGUSDT",
-            "outcome": "long",
-            "title": "PAXGUSDT",
-            "shares": 0.007334042732235,
-            "avg_price": 3604.0,
-            "opened_at": 1798079529.0843036,
-            "stance": "breakout"
-          }
-        },
+        "cash": 997.7920470237851,
+        "positions": {},
         "closed_trades": [
           {
             "market_id": "XAUTUSDT",
@@ -3873,12 +3873,26 @@
             "reason": "Fell below the 10-bar low -- breakout failed",
             "pnl": -0.0670371917759185,
             "stance": "breakout"
+          },
+          {
+            "market_id": "PAXGUSDT",
+            "token_id": "PAXGUSDT",
+            "outcome": "long",
+            "title": "PAXGUSDT",
+            "shares": 0.007334042732235,
+            "avg_price": 3604.0,
+            "exit_price": 3609.26,
+            "opened_at": 1798079529.0843036,
+            "closed_at": 1798130389.6400342,
+            "reason": "Fell below the 10-bar low -- breakout failed",
+            "pnl": 0.012106597699812368,
+            "stance": "breakout"
           }
         ],
         "peak_equity": 1000.0,
         "max_drawdown": 0.0032020922696870003,
         "fee_rate": 0.001,
-        "fees_paid": 1.6465667669817268
+        "fees_paid": 1.6730372340534734
       }
     },
     "breakout-50": {
@@ -5299,17 +5313,10 @@
   },
   "prices": {
     "XAUTUSDT": 3886.52,
-    "PAXGUSDT": 3633.42
+    "PAXGUSDT": 3609.26
   },
   "bars": {
     "PAXGUSDT": [
-      3658.09,
-      3653.03,
-      3652.39,
-      3651.53,
-      3646.97,
-      3641.82,
-      3628.61,
       3630.06,
       3626.4,
       3631.41,
@@ -5452,7 +5459,14 @@
       3627.12,
       3629.87,
       3629.86,
-      3633.42
+      3627.57,
+      3620.91,
+      3615.57,
+      3611.58,
+      3617.46,
+      3616.19,
+      3610.34,
+      3609.26
     ],
     "XAUTUSDT": [
       3990.52,
@@ -5617,6 +5631,6 @@
     "last_error": null
   },
   "scorecard": {},
-  "last_seen_ts": 1798103995.9429488,
+  "last_seen_ts": 1798130389.6571145,
   "seen_hashes": []
 }

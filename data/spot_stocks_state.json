@@ -9,7 +9,7 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 983.4346650766283,
+        "cash": 974.1680822800688,
         "positions": {
           "IBM": {
             "market_id": "IBM",
@@ -29,6 +29,16 @@
             "shares": 0.013101713374636385,
             "avg_price": 734.44,
             "opened_at": 1798103997.4695184,
+            "stance": "momentum"
+          },
+          "NVDA": {
+            "market_id": "NVDA",
+            "token_id": "NVDA",
+            "outcome": "long",
+            "title": "NVDA",
+            "shares": 0.06580912432753018,
+            "avg_price": 140.81,
+            "opened_at": 1798130392.064848,
             "stance": "momentum"
           }
         },
@@ -1623,7 +1633,7 @@
           }
         ],
         "peak_equity": 1006.4828311344118,
-        "max_drawdown": 0.014872701713766326,
+        "max_drawdown": 0.014890652918470998,
         "fee_rate": 0.0,
         "fees_paid": 0.0
       }
@@ -1639,7 +1649,7 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 936.1389151315583,
+        "cash": 836.8951080086536,
         "positions": {
           "SPY": {
             "market_id": "SPY",
@@ -1659,6 +1669,16 @@
             "shares": 0.0944488578178916,
             "avg_price": 460.21,
             "opened_at": 1798063834.305038,
+            "stance": "momentum"
+          },
+          "NVDA": {
+            "market_id": "NVDA",
+            "token_id": "NVDA",
+            "outcome": "long",
+            "title": "NVDA",
+            "shares": 0.7048065273979457,
+            "avg_price": 140.81,
+            "opened_at": 1798130392.0654924,
             "stance": "momentum"
           }
         },
@@ -2167,7 +2187,7 @@
           }
         ],
         "peak_equity": 1001.7215679772406,
-        "max_drawdown": 0.035726559412792354,
+        "max_drawdown": 0.036006514171778824,
         "fee_rate": 0.0,
         "fees_paid": 0.0
       }
@@ -2182,7 +2202,7 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 941.4400009141243,
+        "cash": 895.4969312798273,
         "positions": {
           "SPY": {
             "market_id": "SPY",
@@ -2192,6 +2212,16 @@
             "shares": 0.06495737890811319,
             "avg_price": 734.44,
             "opened_at": 1798103997.4707146,
+            "stance": "momentum"
+          },
+          "NVDA": {
+            "market_id": "NVDA",
+            "token_id": "NVDA",
+            "outcome": "long",
+            "title": "NVDA",
+            "shares": 0.326277037385818,
+            "avg_price": 140.81,
+            "opened_at": 1798130392.0663571,
             "stance": "momentum"
           }
         },
@@ -2455,11 +2485,11 @@
     }
   },
   "prices": {
+    "NVDA": 140.81,
+    "TTWO": 211.3,
     "SPY": 734.44,
     "AAPL": 341.54,
-    "MSFT": 460.21,
-    "NVDA": 141.44,
-    "TTWO": 211.3
+    "MSFT": 460.21
   },
   "bars": {
     "AAPL": [
@@ -2769,8 +2799,6 @@
       211.3
     ],
     "NVDA": [
-      200.75,
-      206.64,
       211.94,
       219.22,
       218.99,
@@ -2868,7 +2896,9 @@
       123.28,
       137.77,
       141.22,
-      141.44
+      141.44,
+      134.93,
+      140.81
     ],
     "MSFT": [
       492.81,
@@ -2983,6 +3013,6 @@
     "note": null
   },
   "scorecard": {},
-  "last_seen_ts": 1798103997.476546,
+  "last_seen_ts": 1798130392.07486,
   "seen_hashes": []
 }
