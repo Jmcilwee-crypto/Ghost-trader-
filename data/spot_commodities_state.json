@@ -5335,18 +5335,11 @@
     }
   },
   "prices": {
-    "XAUTUSDT": 3886.52,
-    "PAXGUSDT": 3610.57
+    "PAXGUSDT": 3612.13,
+    "XAUTUSDT": 3886.52
   },
   "bars": {
     "PAXGUSDT": [
-      3631.74,
-      3623.47,
-      3631.93,
-      3631.2,
-      3630.66,
-      3630.54,
-      3632.86,
       3631.76,
       3634.51,
       3634.89,
@@ -5489,7 +5482,14 @@
       3611.41,
       3611.75,
       3610.07,
-      3610.57
+      3612.81,
+      3610.51,
+      3611.4,
+      3611.33,
+      3611.95,
+      3611.47,
+      3611.8,
+      3612.13
     ],
     "XAUTUSDT": [
       3990.52,
@@ -5651,9 +5651,9 @@
     "sources": {
       "PAXGUSDT": "coinbase"
     },
-    "last_error": null
+    "last_error": "coinbase: 404 Client Error: Not Found for url: https://api.exchange.coinbase.com/products/XAUT-USD/candles?granularity=3600"
   },
   "scorecard": {},
-  "last_seen_ts": 1798163228.9237182,
+  "last_seen_ts": 1798186607.8405945,
   "seen_hashes": []
 }

@@ -1649,7 +1649,7 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 836.8951080086536,
+        "cash": 820.2166970928837,
         "positions": {
           "SPY": {
             "market_id": "SPY",
@@ -1679,6 +1679,16 @@
             "shares": 0.7048065273979457,
             "avg_price": 140.81,
             "opened_at": 1798130392.0654924,
+            "stance": "momentum"
+          },
+          "AAPL": {
+            "market_id": "AAPL",
+            "token_id": "AAPL",
+            "outcome": "long",
+            "title": "AAPL",
+            "shares": 0.048249518083055616,
+            "avg_price": 345.67,
+            "opened_at": 1798186608.3943002,
             "stance": "momentum"
           }
         },
@@ -2000,7 +2010,7 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 694.5202475456578,
+        "cash": 597.8851737472551,
         "positions": {
           "NVDA": {
             "market_id": "NVDA",
@@ -2030,6 +2040,16 @@
             "shares": 0.12260818670122087,
             "avg_price": 734.44,
             "opened_at": 1798103997.4700696,
+            "stance": "breakout"
+          },
+          "AAPL": {
+            "market_id": "AAPL",
+            "token_id": "AAPL",
+            "outcome": "long",
+            "title": "AAPL",
+            "shares": 0.27955875198427016,
+            "avg_price": 345.67,
+            "opened_at": 1798186608.3947804,
             "stance": "breakout"
           }
         },
@@ -2488,16 +2508,14 @@
     }
   },
   "prices": {
+    "AAPL": 345.67,
+    "MSFT": 460.21,
     "NVDA": 141.83,
     "TTWO": 211.3,
-    "SPY": 734.44,
-    "AAPL": 341.54,
-    "MSFT": 460.21
+    "SPY": 734.44
   },
   "bars": {
     "AAPL": [
-      303.42,
-      309.38,
       311.0,
       312.41,
       313.33,
@@ -2595,7 +2613,9 @@
       328.73,
       337.76,
       342.01,
-      341.54
+      341.54,
+      342.43,
+      345.67
     ],
     "SPY": [
       771.33,
@@ -3016,6 +3036,6 @@
     "note": null
   },
   "scorecard": {},
-  "last_seen_ts": 1798163230.2892725,
+  "last_seen_ts": 1798186608.4015303,
   "seen_hashes": []
 }
