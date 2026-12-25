@@ -1910,19 +1910,8 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 876.8288592978836,
-        "positions": {
-          "NVDA": {
-            "market_id": "NVDA",
-            "token_id": "NVDA",
-            "outcome": "long",
-            "title": "NVDA",
-            "shares": 0.7368518977449043,
-            "avg_price": 123.62,
-            "opened_at": 1797339640.1303828,
-            "stance": "mean_reversion"
-          }
-        },
+        "cash": 981.3365639550434,
+        "positions": {},
         "closed_trades": [
           {
             "market_id": "NVDA",
@@ -1978,6 +1967,20 @@
             "closed_at": 1797540381.278811,
             "reason": "Stop loss hit -- down -9.6% from entry",
             "pnl": -7.6814391775800885,
+            "stance": "mean_reversion"
+          },
+          {
+            "market_id": "NVDA",
+            "token_id": "NVDA",
+            "outcome": "long",
+            "title": "NVDA",
+            "shares": 0.7368518977449043,
+            "avg_price": 123.62,
+            "exit_price": 141.83,
+            "opened_at": 1797339640.1303828,
+            "closed_at": 1798163230.2805717,
+            "reason": "RSI recovered to 52 -- back to normal",
+            "pnl": 13.41807305793472,
             "stance": "mean_reversion"
           }
         ],
@@ -2485,11 +2488,11 @@
     }
   },
   "prices": {
-    "MSFT": 460.21,
-    "NVDA": 140.81,
+    "NVDA": 141.83,
     "TTWO": 211.3,
     "SPY": 734.44,
-    "AAPL": 341.54
+    "AAPL": 341.54,
+    "MSFT": 460.21
   },
   "bars": {
     "AAPL": [
@@ -2799,7 +2802,6 @@
       211.3
     ],
     "NVDA": [
-      211.94,
       219.22,
       218.99,
       223.96,
@@ -2898,7 +2900,8 @@
       141.22,
       141.44,
       134.93,
-      140.81
+      140.81,
+      141.83
     ],
     "MSFT": [
       492.81,
@@ -3013,6 +3016,6 @@
     "note": null
   },
   "scorecard": {},
-  "last_seen_ts": 1798147823.8587692,
+  "last_seen_ts": 1798163230.2892725,
   "seen_hashes": []
 }
