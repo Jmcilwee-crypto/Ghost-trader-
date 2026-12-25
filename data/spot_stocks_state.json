@@ -9,7 +9,7 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 974.1680822800688,
+        "cash": 968.2682710992898,
         "positions": {
           "IBM": {
             "market_id": "IBM",
@@ -39,6 +39,16 @@
             "shares": 0.06580912432753018,
             "avg_price": 140.81,
             "opened_at": 1798130392.064848,
+            "stance": "momentum"
+          },
+          "MSFT": {
+            "market_id": "MSFT",
+            "token_id": "MSFT",
+            "outcome": "long",
+            "title": "MSFT",
+            "shares": 0.012643445943850676,
+            "avg_price": 466.63,
+            "opened_at": 1798213924.3681371,
             "stance": "momentum"
           }
         },
@@ -426,7 +436,7 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 897.2579386517922,
+        "cash": 927.301541839678,
         "positions": {
           "NVDA": {
             "market_id": "NVDA",
@@ -436,16 +446,6 @@
             "shares": 0.33530030863239285,
             "avg_price": 125.53,
             "opened_at": 1795337543.7158585,
-            "stance": "mean_reversion"
-          },
-          "MSFT": {
-            "market_id": "MSFT",
-            "token_id": "MSFT",
-            "outcome": "long",
-            "title": "MSFT",
-            "shares": 0.06438420844756171,
-            "avg_price": 467.11,
-            "opened_at": 1796398968.6624033,
             "stance": "mean_reversion"
           },
           "AAPL": {
@@ -487,6 +487,20 @@
             "reason": "Stop loss hit -- down -16.8% from entry",
             "pnl": -6.440405255078094,
             "stance": "mean_reversion"
+          },
+          {
+            "market_id": "MSFT",
+            "token_id": "MSFT",
+            "outcome": "long",
+            "title": "MSFT",
+            "shares": 0.06438420844756171,
+            "avg_price": 467.11,
+            "exit_price": 466.63,
+            "opened_at": 1796398968.6624033,
+            "closed_at": 1798213924.3687565,
+            "reason": "RSI recovered to 57 -- back to normal",
+            "pnl": -0.030904420054831405,
+            "stance": "mean_reversion"
           }
         ],
         "peak_equity": 1003.4718748914556,
@@ -504,7 +518,7 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 892.2559674898504,
+        "cash": 913.2008834784376,
         "positions": {
           "NVDA": {
             "market_id": "NVDA",
@@ -514,16 +528,6 @@
             "shares": 0.3715820450476684,
             "avg_price": 125.53,
             "opened_at": 1795337543.7162464,
-            "stance": "mean_reversion"
-          },
-          "MSFT": {
-            "market_id": "MSFT",
-            "token_id": "MSFT",
-            "outcome": "long",
-            "title": "MSFT",
-            "shares": 0.04488548954972299,
-            "avg_price": 441.6,
-            "opened_at": 1797003953.446709,
             "stance": "mean_reversion"
           },
           "AAPL": {
@@ -648,6 +652,20 @@
             "closed_at": 1796949542.2719762,
             "reason": "Stop loss hit -- down -11.0% from entry",
             "pnl": -3.0326053457569877,
+            "stance": "mean_reversion"
+          },
+          {
+            "market_id": "MSFT",
+            "token_id": "MSFT",
+            "outcome": "long",
+            "title": "MSFT",
+            "shares": 0.04488548954972299,
+            "avg_price": 441.6,
+            "exit_price": 466.63,
+            "opened_at": 1797003953.446709,
+            "closed_at": 1798213924.3694162,
+            "reason": "RSI recovered to 57 -- back to normal",
+            "pnl": 1.1234838034295649,
             "stance": "mean_reversion"
           }
         ],
@@ -2225,7 +2243,7 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 895.4969312798273,
+        "cash": 866.2382072061934,
         "positions": {
           "SPY": {
             "market_id": "SPY",
@@ -2245,6 +2263,16 @@
             "shares": 0.326277037385818,
             "avg_price": 140.81,
             "opened_at": 1798130392.0663571,
+            "stance": "momentum"
+          },
+          "MSFT": {
+            "market_id": "MSFT",
+            "token_id": "MSFT",
+            "outcome": "long",
+            "title": "MSFT",
+            "shares": 0.06270219247290984,
+            "avg_price": 466.63,
+            "opened_at": 1798213924.3701158,
             "stance": "momentum"
           }
         },
@@ -2508,11 +2536,11 @@
     }
   },
   "prices": {
-    "AAPL": 345.67,
-    "MSFT": 460.21,
+    "MSFT": 466.63,
     "NVDA": 141.83,
     "TTWO": 211.3,
-    "SPY": 734.44
+    "SPY": 734.44,
+    "AAPL": 345.67
   },
   "bars": {
     "AAPL": [
@@ -2924,7 +2952,6 @@
       141.83
     ],
     "MSFT": [
-      492.81,
       487.46,
       499.86,
       499.99,
@@ -3023,7 +3050,8 @@
       452.15,
       458.76,
       458.91,
-      460.21
+      460.21,
+      466.63
     ]
   },
   "research": {
@@ -3036,6 +3064,6 @@
     "note": null
   },
   "scorecard": {},
-  "last_seen_ts": 1798186608.4015303,
+  "last_seen_ts": 1798213924.3777177,
   "seen_hashes": []
 }
