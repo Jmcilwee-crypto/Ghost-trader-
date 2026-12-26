@@ -3468,19 +3468,8 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 972.4454337122353,
-        "positions": {
-          "PAXGUSDT": {
-            "market_id": "PAXGUSDT",
-            "token_id": "PAXGUSDT",
-            "outcome": "long",
-            "title": "PAXGUSDT",
-            "shares": 0.007006302229408492,
-            "avg_price": 3614.07,
-            "opened_at": 1798213923.814338,
-            "stance": "breakout"
-          }
-        },
+        "cash": 997.7285004392694,
+        "positions": {},
         "closed_trades": [
           {
             "market_id": "XAUTUSDT",
@@ -3929,12 +3918,26 @@
             "reason": "Fell below the 10-bar low -- breakout failed",
             "pnl": 0.012106597699812368,
             "stance": "breakout"
+          },
+          {
+            "market_id": "PAXGUSDT",
+            "token_id": "PAXGUSDT",
+            "outcome": "long",
+            "title": "PAXGUSDT",
+            "shares": 0.007006302229408492,
+            "avg_price": 3614.07,
+            "exit_price": 3612.23,
+            "opened_at": 1798213923.814338,
+            "closed_at": 1798246448.6395044,
+            "reason": "Fell below the 10-bar low -- breakout failed",
+            "pnl": -0.038199971204247674,
+            "stance": "breakout"
           }
         ],
         "peak_equity": 1000.0,
         "max_drawdown": 0.0032020922696870003,
         "fee_rate": 0.001,
-        "fees_paid": 1.6983838473650232
+        "fees_paid": 1.7236922224671596
       }
     },
     "breakout-50": {
@@ -5355,14 +5358,10 @@
   },
   "prices": {
     "XAUTUSDT": 3886.52,
-    "PAXGUSDT": 3614.99
+    "PAXGUSDT": 3612.23
   },
   "bars": {
     "PAXGUSDT": [
-      3635.54,
-      3635.25,
-      3635.24,
-      3633.02,
       3632.77,
       3632.63,
       3634.09,
@@ -5508,7 +5507,11 @@
       3614.76,
       3615.73,
       3615.97,
-      3614.99
+      3615.23,
+      3615.65,
+      3612.65,
+      3612.67,
+      3612.23
     ],
     "XAUTUSDT": [
       3990.52,
@@ -5673,6 +5676,6 @@
     "last_error": null
   },
   "scorecard": {},
-  "last_seen_ts": 1798232325.260226,
+  "last_seen_ts": 1798246448.6530294,
   "seen_hashes": []
 }
