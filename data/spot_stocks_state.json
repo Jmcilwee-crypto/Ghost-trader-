@@ -446,18 +446,8 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 927.301541839678,
+        "cash": 974.8571846130102,
         "positions": {
-          "NVDA": {
-            "market_id": "NVDA",
-            "token_id": "NVDA",
-            "outcome": "long",
-            "title": "NVDA",
-            "shares": 0.33530030863239285,
-            "avg_price": 125.53,
-            "opened_at": 1795337543.7158585,
-            "stance": "mean_reversion"
-          },
           "AAPL": {
             "market_id": "AAPL",
             "token_id": "AAPL",
@@ -511,6 +501,20 @@
             "reason": "RSI recovered to 57 -- back to normal",
             "pnl": -0.030904420054831405,
             "stance": "mean_reversion"
+          },
+          {
+            "market_id": "NVDA",
+            "token_id": "NVDA",
+            "outcome": "long",
+            "title": "NVDA",
+            "shares": 0.33530030863239285,
+            "avg_price": 125.53,
+            "exit_price": 141.83,
+            "opened_at": 1795337543.7158585,
+            "closed_at": 1798323888.6750746,
+            "reason": "RSI recovered to 60 -- back to normal",
+            "pnl": 5.465395030708002,
+            "stance": "mean_reversion"
           }
         ],
         "peak_equity": 1003.4718748914556,
@@ -528,18 +532,8 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 913.2008834784376,
+        "cash": 965.9023649275484,
         "positions": {
-          "NVDA": {
-            "market_id": "NVDA",
-            "token_id": "NVDA",
-            "outcome": "long",
-            "title": "NVDA",
-            "shares": 0.3715820450476684,
-            "avg_price": 125.53,
-            "opened_at": 1795337543.7162464,
-            "stance": "mean_reversion"
-          },
           "AAPL": {
             "market_id": "AAPL",
             "token_id": "AAPL",
@@ -676,6 +670,20 @@
             "closed_at": 1798213924.3694162,
             "reason": "RSI recovered to 57 -- back to normal",
             "pnl": 1.1234838034295649,
+            "stance": "mean_reversion"
+          },
+          {
+            "market_id": "NVDA",
+            "token_id": "NVDA",
+            "outcome": "long",
+            "title": "NVDA",
+            "shares": 0.3715820450476684,
+            "avg_price": 125.53,
+            "exit_price": 141.83,
+            "opened_at": 1795337543.7162464,
+            "closed_at": 1798323888.6755676,
+            "reason": "RSI recovered to 60 -- back to normal",
+            "pnl": 6.056787334277004,
             "stance": "mean_reversion"
           }
         ],
@@ -2556,11 +2564,11 @@
     }
   },
   "prices": {
-    "MSFT": 466.63,
     "NVDA": 141.83,
     "TTWO": 211.3,
     "SPY": 740.23,
-    "AAPL": 345.67
+    "AAPL": 345.67,
+    "MSFT": 466.63
   },
   "bars": {
     "AAPL": [
@@ -2870,7 +2878,6 @@
       211.3
     ],
     "NVDA": [
-      219.22,
       218.99,
       223.96,
       217.55,
@@ -2969,6 +2976,7 @@
       141.44,
       134.93,
       140.81,
+      141.83,
       141.83
     ],
     "MSFT": [
@@ -3084,6 +3092,6 @@
     "note": null
   },
   "scorecard": {},
-  "last_seen_ts": 1798309851.2849874,
+  "last_seen_ts": 1798323888.6819558,
   "seen_hashes": []
 }
