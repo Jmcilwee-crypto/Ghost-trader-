@@ -1361,7 +1361,7 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 805.9236460909601,
+        "cash": 799.9684535091079,
         "positions": {
           "SPY": {
             "market_id": "SPY",
@@ -1401,6 +1401,16 @@
             "shares": 0.09063438292990299,
             "avg_price": 341.54,
             "opened_at": 1798047202.0494545,
+            "stance": "momentum"
+          },
+          "TTWO": {
+            "market_id": "TTWO",
+            "token_id": "TTWO",
+            "outcome": "long",
+            "title": "TTWO",
+            "shares": 0.028190260742495813,
+            "avg_price": 211.25,
+            "opened_at": 1798399048.3370893,
             "stance": "momentum"
           }
         },
@@ -2572,11 +2582,11 @@
     }
   },
   "prices": {
-    "MSFT": 466.63,
-    "NVDA": 141.83,
-    "TTWO": 211.3,
+    "TTWO": 211.25,
     "SPY": 740.23,
-    "AAPL": 345.67
+    "AAPL": 345.67,
+    "MSFT": 466.63,
+    "NVDA": 141.83
   },
   "bars": {
     "AAPL": [
@@ -2784,7 +2794,6 @@
       740.23
     ],
     "TTWO": [
-      240.22,
       234.91,
       232.47,
       246.5,
@@ -2883,7 +2892,8 @@
       210.01,
       209.97,
       212.19,
-      211.3
+      211.3,
+      211.25
     ],
     "NVDA": [
       219.22,
@@ -3100,6 +3110,6 @@
     "note": null
   },
   "scorecard": {},
-  "last_seen_ts": 1798383341.998372,
+  "last_seen_ts": 1798399048.3454576,
   "seen_hashes": []
 }
