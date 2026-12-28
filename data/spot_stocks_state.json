@@ -2582,11 +2582,11 @@
     }
   },
   "prices": {
-    "MSFT": 466.63,
-    "NVDA": 141.83,
     "TTWO": 211.25,
     "SPY": 740.23,
-    "AAPL": 345.67
+    "AAPL": 345.67,
+    "MSFT": 466.63,
+    "NVDA": 141.83
   },
   "bars": {
     "AAPL": [
@@ -3110,6 +3110,6 @@
     "note": null
   },
   "scorecard": {},
-  "last_seen_ts": 1798453964.194042,
+  "last_seen_ts": 1798492068.753125,
   "seen_hashes": []
 }
