@@ -4606,49 +4606,8 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 967.7200175561906,
-        "positions": {
-          "BNBUSDT": {
-            "market_id": "BNBUSDT",
-            "token_id": "BNBUSDT",
-            "outcome": "long",
-            "title": "BNBUSDT",
-            "shares": 0.0036034908032740068,
-            "avg_price": 470.31,
-            "opened_at": 1798357662.136594,
-            "stance": "momentum"
-          },
-          "BTCUSDT": {
-            "market_id": "BTCUSDT",
-            "token_id": "BTCUSDT",
-            "outcome": "long",
-            "title": "BTCUSDT",
-            "shares": 9.015086622855953e-05,
-            "avg_price": 49893.84,
-            "opened_at": 1798383340.564474,
-            "stance": "momentum"
-          },
-          "ETHUSDT": {
-            "market_id": "ETHUSDT",
-            "token_id": "ETHUSDT",
-            "outcome": "long",
-            "title": "ETHUSDT",
-            "shares": 0.0047935525439704975,
-            "avg_price": 1598.18,
-            "opened_at": 1798383340.5655391,
-            "stance": "momentum"
-          },
-          "SOLUSDT": {
-            "market_id": "SOLUSDT",
-            "token_id": "SOLUSDT",
-            "outcome": "long",
-            "title": "SOLUSDT",
-            "shares": 0.08198505185373207,
-            "avg_price": 61.08,
-            "opened_at": 1798399045.8202443,
-            "stance": "momentum"
-          }
-        },
+        "cash": 985.8531675452538,
+        "positions": {},
         "closed_trades": [
           {
             "market_id": "BTCUSDT",
@@ -6749,12 +6708,68 @@
             "reason": "10-bar average dropped below the 50-bar -- trend over",
             "pnl": 0.06630074372371751,
             "stance": "momentum"
+          },
+          {
+            "market_id": "ETHUSDT",
+            "token_id": "ETHUSDT",
+            "outcome": "long",
+            "title": "ETHUSDT",
+            "shares": 0.0047935525439704975,
+            "avg_price": 1598.18,
+            "exit_price": 1534.63,
+            "opened_at": 1798383340.5655391,
+            "closed_at": 1798453962.3437805,
+            "reason": "10-bar average dropped below the 50-bar -- trend over",
+            "pnl": -0.31198659370987847,
+            "stance": "momentum"
+          },
+          {
+            "market_id": "SOLUSDT",
+            "token_id": "SOLUSDT",
+            "outcome": "long",
+            "title": "SOLUSDT",
+            "shares": 0.08198505185373207,
+            "avg_price": 61.08,
+            "exit_price": 58.61,
+            "opened_at": 1798399045.8202443,
+            "closed_at": 1798453962.3461554,
+            "reason": "10-bar average dropped below the 50-bar -- trend over",
+            "pnl": -0.20730822196786505,
+            "stance": "momentum"
+          },
+          {
+            "market_id": "BNBUSDT",
+            "token_id": "BNBUSDT",
+            "outcome": "long",
+            "title": "BNBUSDT",
+            "shares": 0.0036034908032740068,
+            "avg_price": 470.31,
+            "exit_price": 455.52,
+            "opened_at": 1798357662.136594,
+            "closed_at": 1798453962.3479013,
+            "reason": "10-bar average dropped below the 50-bar -- trend over",
+            "pnl": -0.054937091111129883,
+            "stance": "momentum"
+          },
+          {
+            "market_id": "BTCUSDT",
+            "token_id": "BTCUSDT",
+            "outcome": "long",
+            "title": "BTCUSDT",
+            "shares": 9.015086622855953e-05,
+            "avg_price": 49893.84,
+            "exit_price": 48234.32,
+            "opened_at": 1798383340.564474,
+            "closed_at": 1798453962.3497295,
+            "reason": "10-bar average dropped below the 50-bar -- trend over",
+            "pnl": -0.15395553125356395,
+            "stance": "momentum"
           }
         ],
         "peak_equity": 1005.6744205868728,
         "max_drawdown": 0.021054100859046476,
         "fee_rate": 0.001,
-        "fees_paid": 1.8999890712409877
+        "fees_paid": 1.9181403725313413
       }
     },
     "momentum-20/100": {
@@ -6766,39 +6781,8 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 979.441439877191,
-        "positions": {
-          "BTCUSDT": {
-            "market_id": "BTCUSDT",
-            "token_id": "BTCUSDT",
-            "outcome": "long",
-            "title": "BTCUSDT",
-            "shares": 3.0302052102994498e-05,
-            "avg_price": 47176.79,
-            "opened_at": 1797995876.0763638,
-            "stance": "momentum"
-          },
-          "BNBUSDT": {
-            "market_id": "BNBUSDT",
-            "token_id": "BNBUSDT",
-            "outcome": "long",
-            "title": "BNBUSDT",
-            "shares": 0.013978115882465019,
-            "avg_price": 450.21,
-            "opened_at": 1798022044.8778214,
-            "stance": "momentum"
-          },
-          "ETHUSDT": {
-            "market_id": "ETHUSDT",
-            "token_id": "ETHUSDT",
-            "outcome": "long",
-            "title": "ETHUSDT",
-            "shares": 0.002127942149666278,
-            "avg_price": 1506.11,
-            "opened_at": 1798047200.0471025,
-            "stance": "momentum"
-          }
-        },
+        "cash": 990.5248594488206,
+        "positions": {},
         "closed_trades": [
           {
             "market_id": "SOLUSDT",
@@ -7989,12 +7973,54 @@
             "reason": "20-bar average dropped below the 100-bar -- trend over",
             "pnl": 0.030498692223064165,
             "stance": "momentum"
+          },
+          {
+            "market_id": "ETHUSDT",
+            "token_id": "ETHUSDT",
+            "outcome": "long",
+            "title": "ETHUSDT",
+            "shares": 0.002127942149666278,
+            "avg_price": 1506.11,
+            "exit_price": 1534.63,
+            "opened_at": 1798047200.0471025,
+            "closed_at": 1798453962.3441885,
+            "reason": "20-bar average dropped below the 100-bar -- trend over",
+            "pnl": 0.057423306247340294,
+            "stance": "momentum"
+          },
+          {
+            "market_id": "BNBUSDT",
+            "token_id": "BNBUSDT",
+            "outcome": "long",
+            "title": "BNBUSDT",
+            "shares": 0.013978115882465019,
+            "avg_price": 450.21,
+            "exit_price": 455.52,
+            "opened_at": 1798022044.8778214,
+            "closed_at": 1798453962.3482468,
+            "reason": "20-bar average dropped below the 100-bar -- trend over",
+            "pnl": 0.06785648398910817,
+            "stance": "momentum"
+          },
+          {
+            "market_id": "BTCUSDT",
+            "token_id": "BTCUSDT",
+            "outcome": "long",
+            "title": "BTCUSDT",
+            "shares": 3.0302052102994498e-05,
+            "avg_price": 47176.79,
+            "exit_price": 48234.32,
+            "opened_at": 1797995876.0763638,
+            "closed_at": 1798453962.3500361,
+            "reason": "20-bar average dropped below the 100-bar -- trend over",
+            "pnl": 0.03058373028268713,
+            "stance": "momentum"
           }
         ],
         "peak_equity": 1004.6241865083488,
         "max_drawdown": 0.015171701854414722,
         "fee_rate": 0.001,
-        "fees_paid": 0.7429610444681211
+        "fees_paid": 0.7540555585538364
       }
     },
     "meanrev-25": {
@@ -8006,7 +8032,7 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 942.2901484726242,
+        "cash": 809.0638074022501,
         "positions": {
           "XRPUSDT": {
             "market_id": "XRPUSDT",
@@ -8016,6 +8042,46 @@
             "shares": 29.707193374792567,
             "avg_price": 0.781,
             "opened_at": 1798426111.6219716,
+            "stance": "mean_reversion"
+          },
+          "ETHUSDT": {
+            "market_id": "ETHUSDT",
+            "token_id": "ETHUSDT",
+            "outcome": "long",
+            "title": "ETHUSDT",
+            "shares": 0.02328541271971256,
+            "avg_price": 1534.63,
+            "opened_at": 1798453962.344698,
+            "stance": "mean_reversion"
+          },
+          "SOLUSDT": {
+            "market_id": "SOLUSDT",
+            "token_id": "SOLUSDT",
+            "outcome": "long",
+            "title": "SOLUSDT",
+            "shares": 0.5695071982776337,
+            "avg_price": 58.61,
+            "opened_at": 1798453962.346514,
+            "stance": "mean_reversion"
+          },
+          "BNBUSDT": {
+            "market_id": "BNBUSDT",
+            "token_id": "BNBUSDT",
+            "outcome": "long",
+            "title": "BNBUSDT",
+            "shares": 0.07322717658023731,
+            "avg_price": 455.52,
+            "opened_at": 1798453962.34862,
+            "stance": "mean_reversion"
+          },
+          "BTCUSDT": {
+            "market_id": "BTCUSDT",
+            "token_id": "BTCUSDT",
+            "outcome": "long",
+            "title": "BTCUSDT",
+            "shares": 0.0006348873880749131,
+            "avg_price": 48234.32,
+            "opened_at": 1798453962.3503695,
             "stance": "mean_reversion"
           }
         },
@@ -9648,7 +9714,7 @@
         "peak_equity": 1001.3672888310301,
         "max_drawdown": 0.04679945517120752,
         "fee_rate": 0.001,
-        "fees_paid": 7.213802137159203
+        "fees_paid": 7.347028478229577
       }
     },
     "meanrev-30": {
@@ -9660,7 +9726,7 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 880.2565595143274,
+        "cash": 800.4948574080685,
         "positions": {
           "XRPUSDT": {
             "market_id": "XRPUSDT",
@@ -9690,6 +9756,26 @@
             "shares": 0.05538604348814428,
             "avg_price": 460.06,
             "opened_at": 1798426111.626983,
+            "stance": "mean_reversion"
+          },
+          "ETHUSDT": {
+            "market_id": "ETHUSDT",
+            "token_id": "ETHUSDT",
+            "outcome": "long",
+            "title": "ETHUSDT",
+            "shares": 0.026597815185262084,
+            "avg_price": 1534.63,
+            "opened_at": 1798453962.345025,
+            "stance": "mean_reversion"
+          },
+          "SOLUSDT": {
+            "market_id": "SOLUSDT",
+            "token_id": "SOLUSDT",
+            "outcome": "long",
+            "title": "SOLUSDT",
+            "shares": 0.6630973432245999,
+            "avg_price": 58.61,
+            "opened_at": 1798453962.3468676,
             "stance": "mean_reversion"
           }
         },
@@ -11840,7 +11926,7 @@
         "peak_equity": 1002.1917444965848,
         "max_drawdown": 0.05362812519226981,
         "fee_rate": 0.001,
-        "fees_paid": 9.54238359150658
+        "fees_paid": 9.622145293612839
       }
     },
     "meanrev-35": {
@@ -17882,49 +17968,8 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 967.7200175561906,
-        "positions": {
-          "BNBUSDT": {
-            "market_id": "BNBUSDT",
-            "token_id": "BNBUSDT",
-            "outcome": "long",
-            "title": "BNBUSDT",
-            "shares": 0.0036034908032740068,
-            "avg_price": 470.31,
-            "opened_at": 1798357662.1375,
-            "stance": "vol_scaled_momentum"
-          },
-          "BTCUSDT": {
-            "market_id": "BTCUSDT",
-            "token_id": "BTCUSDT",
-            "outcome": "long",
-            "title": "BTCUSDT",
-            "shares": 9.015086622855953e-05,
-            "avg_price": 49893.84,
-            "opened_at": 1798383340.5648537,
-            "stance": "vol_scaled_momentum"
-          },
-          "ETHUSDT": {
-            "market_id": "ETHUSDT",
-            "token_id": "ETHUSDT",
-            "outcome": "long",
-            "title": "ETHUSDT",
-            "shares": 0.0047935525439704975,
-            "avg_price": 1598.18,
-            "opened_at": 1798383340.5659666,
-            "stance": "vol_scaled_momentum"
-          },
-          "SOLUSDT": {
-            "market_id": "SOLUSDT",
-            "token_id": "SOLUSDT",
-            "outcome": "long",
-            "title": "SOLUSDT",
-            "shares": 0.08198505185373207,
-            "avg_price": 61.08,
-            "opened_at": 1798399045.8211646,
-            "stance": "vol_scaled_momentum"
-          }
-        },
+        "cash": 985.8531675452538,
+        "positions": {},
         "closed_trades": [
           {
             "market_id": "BTCUSDT",
@@ -20025,12 +20070,68 @@
             "reason": "10-bar average dropped below the 50-bar -- trend over",
             "pnl": 0.06630074372371751,
             "stance": "vol_scaled_momentum"
+          },
+          {
+            "market_id": "ETHUSDT",
+            "token_id": "ETHUSDT",
+            "outcome": "long",
+            "title": "ETHUSDT",
+            "shares": 0.0047935525439704975,
+            "avg_price": 1598.18,
+            "exit_price": 1534.63,
+            "opened_at": 1798383340.5659666,
+            "closed_at": 1798453962.3454082,
+            "reason": "10-bar average dropped below the 50-bar -- trend over",
+            "pnl": -0.31198659370987847,
+            "stance": "vol_scaled_momentum"
+          },
+          {
+            "market_id": "SOLUSDT",
+            "token_id": "SOLUSDT",
+            "outcome": "long",
+            "title": "SOLUSDT",
+            "shares": 0.08198505185373207,
+            "avg_price": 61.08,
+            "exit_price": 58.61,
+            "opened_at": 1798399045.8211646,
+            "closed_at": 1798453962.3471951,
+            "reason": "10-bar average dropped below the 50-bar -- trend over",
+            "pnl": -0.20730822196786505,
+            "stance": "vol_scaled_momentum"
+          },
+          {
+            "market_id": "BNBUSDT",
+            "token_id": "BNBUSDT",
+            "outcome": "long",
+            "title": "BNBUSDT",
+            "shares": 0.0036034908032740068,
+            "avg_price": 470.31,
+            "exit_price": 455.52,
+            "opened_at": 1798357662.1375,
+            "closed_at": 1798453962.3489885,
+            "reason": "10-bar average dropped below the 50-bar -- trend over",
+            "pnl": -0.054937091111129883,
+            "stance": "vol_scaled_momentum"
+          },
+          {
+            "market_id": "BTCUSDT",
+            "token_id": "BTCUSDT",
+            "outcome": "long",
+            "title": "BTCUSDT",
+            "shares": 9.015086622855953e-05,
+            "avg_price": 49893.84,
+            "exit_price": 48234.32,
+            "opened_at": 1798383340.5648537,
+            "closed_at": 1798453962.3507433,
+            "reason": "10-bar average dropped below the 50-bar -- trend over",
+            "pnl": -0.15395553125356395,
+            "stance": "vol_scaled_momentum"
           }
         ],
         "peak_equity": 1005.6744205868728,
         "max_drawdown": 0.021054100859046476,
         "fee_rate": 0.001,
-        "fees_paid": 1.8999890712409877
+        "fees_paid": 1.9181403725313413
       }
     },
     "momentum-tp": {
@@ -20043,49 +20144,8 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 966.9679022350696,
-        "positions": {
-          "BNBUSDT": {
-            "market_id": "BNBUSDT",
-            "token_id": "BNBUSDT",
-            "outcome": "long",
-            "title": "BNBUSDT",
-            "shares": 0.0036006901578461013,
-            "avg_price": 470.31,
-            "opened_at": 1798357662.1380146,
-            "stance": "momentum"
-          },
-          "BTCUSDT": {
-            "market_id": "BTCUSDT",
-            "token_id": "BTCUSDT",
-            "outcome": "long",
-            "title": "BTCUSDT",
-            "shares": 9.008080066571827e-05,
-            "avg_price": 49893.84,
-            "opened_at": 1798383340.565181,
-            "stance": "momentum"
-          },
-          "ETHUSDT": {
-            "market_id": "ETHUSDT",
-            "token_id": "ETHUSDT",
-            "outcome": "long",
-            "title": "ETHUSDT",
-            "shares": 0.0047898269784706505,
-            "avg_price": 1598.18,
-            "opened_at": 1798383340.5662642,
-            "stance": "momentum"
-          },
-          "SOLUSDT": {
-            "market_id": "SOLUSDT",
-            "token_id": "SOLUSDT",
-            "outcome": "long",
-            "title": "SOLUSDT",
-            "shares": 0.08192133278986707,
-            "avg_price": 61.08,
-            "opened_at": 1798399045.821527,
-            "stance": "momentum"
-          }
-        },
+        "cash": 985.0869590776861,
+        "positions": {},
         "closed_trades": [
           {
             "market_id": "BTCUSDT",
@@ -22200,12 +22260,68 @@
             "reason": "10-bar average dropped below the 50-bar -- trend over",
             "pnl": 0.06624921455799641,
             "stance": "momentum"
+          },
+          {
+            "market_id": "ETHUSDT",
+            "token_id": "ETHUSDT",
+            "outcome": "long",
+            "title": "ETHUSDT",
+            "shares": 0.0047898269784706505,
+            "avg_price": 1598.18,
+            "exit_price": 1534.63,
+            "opened_at": 1798383340.5662642,
+            "closed_at": 1798453962.3457863,
+            "reason": "10-bar average dropped below the 50-bar -- trend over",
+            "pnl": -0.3117441166577798,
+            "stance": "momentum"
+          },
+          {
+            "market_id": "SOLUSDT",
+            "token_id": "SOLUSDT",
+            "outcome": "long",
+            "title": "SOLUSDT",
+            "shares": 0.08192133278986707,
+            "avg_price": 61.08,
+            "exit_price": 58.61,
+            "opened_at": 1798399045.821527,
+            "closed_at": 1798453962.3475502,
+            "reason": "10-bar average dropped below the 50-bar -- trend over",
+            "pnl": -0.2071471013057855,
+            "stance": "momentum"
+          },
+          {
+            "market_id": "BNBUSDT",
+            "token_id": "BNBUSDT",
+            "outcome": "long",
+            "title": "BNBUSDT",
+            "shares": 0.0036006901578461013,
+            "avg_price": 470.31,
+            "exit_price": 455.52,
+            "opened_at": 1798357662.1380146,
+            "closed_at": 1798453962.3493524,
+            "reason": "10-bar average dropped below the 50-bar -- trend over",
+            "pnl": -0.054894393815245954,
+            "stance": "momentum"
+          },
+          {
+            "market_id": "BTCUSDT",
+            "token_id": "BTCUSDT",
+            "outcome": "long",
+            "title": "BTCUSDT",
+            "shares": 9.008080066571827e-05,
+            "avg_price": 49893.84,
+            "exit_price": 48234.32,
+            "opened_at": 1798383340.565181,
+            "closed_at": 1798453962.3510795,
+            "reason": "10-bar average dropped below the 50-bar -- trend over",
+            "pnl": -0.15383587648593836,
+            "stance": "momentum"
           }
         ],
         "peak_equity": 1008.8754798875149,
         "max_drawdown": 0.02491862269018324,
         "fee_rate": 0.001,
-        "fees_paid": 2.0168784588744253
+        "fees_paid": 2.0350156529110786
       }
     },
     "buy-and-hold": {
@@ -22276,22 +22392,14 @@
     }
   },
   "prices": {
-    "XRPUSDT": 0.781,
-    "BTCUSDT": 48613.77,
-    "ETHUSDT": 1558.04,
-    "SOLUSDT": 59.17,
-    "BNBUSDT": 460.06
+    "ETHUSDT": 1534.63,
+    "SOLUSDT": 58.61,
+    "BNBUSDT": 455.52,
+    "XRPUSDT": 0.7686,
+    "BTCUSDT": 48234.32
   },
   "bars": {
     "BNBUSDT": [
-      439.08,
-      441.16,
-      440.98,
-      440.47,
-      440.86,
-      444.93,
-      445.85,
-      443.75,
       437.44,
       436.86,
       438.77,
@@ -22433,17 +22541,17 @@
       464.01,
       464.67,
       461.95,
-      460.06
+      460.07,
+      460.79,
+      458.8,
+      458.88,
+      458.0,
+      453.67,
+      454.18,
+      455.19,
+      455.52
     ],
     "XRPUSDT": [
-      0.7512,
-      0.7537,
-      0.7535,
-      0.7517,
-      0.7514,
-      0.753,
-      0.756,
-      0.7539,
       0.7417,
       0.738,
       0.7416,
@@ -22585,17 +22693,17 @@
       0.789,
       0.7894,
       0.7836,
-      0.781
+      0.7793,
+      0.782,
+      0.7791,
+      0.7794,
+      0.7775,
+      0.7672,
+      0.7681,
+      0.7693,
+      0.7686
     ],
     "BTCUSDT": [
-      44871.74,
-      45073.14,
-      44995.99,
-      44972.17,
-      45032.83,
-      45421.63,
-      45804.47,
-      45568.89,
       44752.76,
       44805.53,
       44906.06,
@@ -22737,17 +22845,17 @@
       49249.08,
       49180.17,
       48763.13,
-      48613.77
+      48474.14,
+      48549.43,
+      48296.18,
+      48366.0,
+      48349.02,
+      47968.28,
+      48173.9,
+      48285.72,
+      48234.32
     ],
     "ETHUSDT": [
-      1475.48,
-      1483.05,
-      1485.79,
-      1483.14,
-      1486.6,
-      1502.28,
-      1506.39,
-      1489.8,
       1459.17,
       1453.73,
       1451.1,
@@ -22889,17 +22997,17 @@
       1577.69,
       1575.13,
       1564.1,
-      1558.04
+      1557.12,
+      1563.34,
+      1556.83,
+      1555.7,
+      1547.92,
+      1529.55,
+      1532.6,
+      1534.96,
+      1534.63
     ],
     "SOLUSDT": [
-      57.54,
-      57.93,
-      57.98,
-      57.79,
-      57.56,
-      57.87,
-      58.1,
-      57.78,
       56.72,
       56.67,
       56.96,
@@ -23041,7 +23149,15 @@
       59.76,
       59.75,
       59.39,
-      59.17
+      59.07,
+      59.33,
+      59.19,
+      59.09,
+      58.91,
+      58.44,
+      58.6,
+      58.67,
+      58.61
     ]
   },
   "research": {
@@ -23049,15 +23165,15 @@
     "symbols_cached": 5,
     "requests_made": 10,
     "sources": {
-      "XRPUSDT": "coinbase",
-      "BTCUSDT": "coinbase",
       "ETHUSDT": "coinbase",
       "SOLUSDT": "coinbase",
-      "BNBUSDT": "coinbase"
+      "BNBUSDT": "coinbase",
+      "XRPUSDT": "coinbase",
+      "BTCUSDT": "coinbase"
     },
     "last_error": null
   },
   "scorecard": {},
-  "last_seen_ts": 1798426111.687066,
+  "last_seen_ts": 1798453962.3937922,
   "seen_hashes": []
 }
