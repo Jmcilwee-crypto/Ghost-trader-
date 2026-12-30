@@ -9,19 +9,8 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 998.2067142806602,
-        "positions": {
-          "PAXGUSDT": {
-            "market_id": "PAXGUSDT",
-            "token_id": "PAXGUSDT",
-            "outcome": "long",
-            "title": "PAXGUSDT",
-            "shares": 0.00030731336254715173,
-            "avg_price": 3545.81,
-            "opened_at": 1798614889.9298234,
-            "stance": "momentum"
-          }
-        },
+        "cash": 999.2926652880175,
+        "positions": {},
         "closed_trades": [
           {
             "market_id": "PAXGUSDT",
@@ -848,12 +837,26 @@
             "reason": "5-bar average dropped below the 20-bar -- trend over",
             "pnl": -0.03218658417028578,
             "stance": "momentum"
+          },
+          {
+            "market_id": "PAXGUSDT",
+            "token_id": "PAXGUSDT",
+            "outcome": "long",
+            "title": "PAXGUSDT",
+            "shares": 0.00030731336254715173,
+            "avg_price": 3545.81,
+            "exit_price": 3537.23,
+            "opened_at": 1798614889.9298234,
+            "closed_at": 1798643434.7649062,
+            "reason": "5-bar average dropped below the 20-bar -- trend over",
+            "pnl": -0.003723786696057103,
+            "stance": "momentum"
           }
         ],
         "peak_equity": 1000.0655635321914,
-        "max_drawdown": 0.0007691240309897373,
+        "max_drawdown": 0.0007728475735571483,
         "fee_rate": 0.001,
-        "fees_paid": 0.3385827460659175
+        "fees_paid": 0.33966978411132015
       }
     },
     "momentum-10/50": {
@@ -5524,18 +5527,10 @@
   },
   "prices": {
     "XAUTUSDT": 3886.52,
-    "PAXGUSDT": 3545.81
+    "PAXGUSDT": 3537.23
   },
   "bars": {
     "PAXGUSDT": [
-      3609.87,
-      3611.67,
-      3616.33,
-      3624.48,
-      3627.12,
-      3629.87,
-      3629.86,
-      3627.57,
       3620.91,
       3615.57,
       3611.58,
@@ -5677,7 +5672,15 @@
       3534.49,
       3546.4,
       3549.01,
-      3545.81
+      3542.83,
+      3536.8,
+      3529.87,
+      3526.19,
+      3516.98,
+      3510.85,
+      3520.35,
+      3537.99,
+      3537.23
     ],
     "XAUTUSDT": [
       3990.52,
@@ -5842,6 +5845,6 @@
     "last_error": null
   },
   "scorecard": {},
-  "last_seen_ts": 1798614889.9421124,
+  "last_seen_ts": 1798643434.7772777,
   "seen_hashes": []
 }
