@@ -1845,11 +1845,11 @@
     }
   },
   "prices": {
-    "EURUSD": 1.0597,
-    "GBPUSD": 1.2699,
     "JPYUSD": 0.0061528,
     "AUDUSD": 0.64734,
-    "CHFUSD": 1.1506
+    "CHFUSD": 1.1506,
+    "EURUSD": 1.0597,
+    "GBPUSD": 1.2699
   },
   "bars": {
     "AUDUSD": [
@@ -2620,6 +2620,6 @@
     "last_error": null
   },
   "scorecard": {},
-  "last_seen_ts": 1798681648.9742346,
+  "last_seen_ts": 1798706630.9148834,
   "seen_hashes": []
 }
