@@ -1391,7 +1391,7 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 805.7694453646988,
+        "cash": 900.4484030839336,
         "positions": {
           "SPY": {
             "market_id": "SPY",
@@ -1401,16 +1401,6 @@
             "shares": 0.019875977290316888,
             "avg_price": 727.39,
             "opened_at": 1797716987.532403,
-            "stance": "momentum"
-          },
-          "NVDA": {
-            "market_id": "NVDA",
-            "token_id": "NVDA",
-            "outcome": "long",
-            "title": "NVDA",
-            "shares": 0.7021057302130879,
-            "avg_price": 141.22,
-            "opened_at": 1797795660.2878873,
             "stance": "momentum"
           },
           "MSFT": {
@@ -1714,10 +1704,24 @@
             "reason": "3-bar average dropped below the 10-bar -- trend over",
             "pnl": -0.1542007262614522,
             "stance": "momentum"
+          },
+          {
+            "market_id": "NVDA",
+            "token_id": "NVDA",
+            "outcome": "long",
+            "title": "NVDA",
+            "shares": 0.7021057302130879,
+            "avg_price": 141.22,
+            "exit_price": 134.85,
+            "opened_at": 1797795660.2878873,
+            "closed_at": 1798755801.05678,
+            "reason": "3-bar average dropped below the 10-bar -- trend over",
+            "pnl": -4.472413501457368,
+            "stance": "momentum"
           }
         ],
         "peak_equity": 1006.4828311344118,
-        "max_drawdown": 0.015384157830828374,
+        "max_drawdown": 0.019053446592325076,
         "fee_rate": 0.0,
         "fees_paid": 0.0
       }
@@ -1989,7 +1993,7 @@
           }
         ],
         "peak_equity": 1005.5468673719411,
-        "max_drawdown": 0.013515443844530427,
+        "max_drawdown": 0.017202275810704614,
         "fee_rate": 0.0,
         "fees_paid": 0.0
       }
@@ -2094,18 +2098,8 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 692.9295582468673,
+        "cash": 785.1658794911577,
         "positions": {
-          "NVDA": {
-            "market_id": "NVDA",
-            "token_id": "NVDA",
-            "outcome": "long",
-            "title": "NVDA",
-            "shares": 0.6839920003284423,
-            "avg_price": 141.22,
-            "opened_at": 1797795660.2883866,
-            "stance": "breakout"
-          },
           "MSFT": {
             "market_id": "MSFT",
             "token_id": "MSFT",
@@ -2295,10 +2289,24 @@
             "reason": "Fell below the 5-bar low -- breakout failed",
             "pnl": -1.590689298790494,
             "stance": "breakout"
+          },
+          {
+            "market_id": "NVDA",
+            "token_id": "NVDA",
+            "outcome": "long",
+            "title": "NVDA",
+            "shares": 0.6839920003284423,
+            "avg_price": 141.22,
+            "exit_price": 134.85,
+            "opened_at": 1797795660.2883866,
+            "closed_at": 1798755801.0572345,
+            "reason": "Fell below the 5-bar low -- breakout failed",
+            "pnl": -4.357029042092179,
+            "stance": "breakout"
           }
         ],
         "peak_equity": 1001.7215679772406,
-        "max_drawdown": 0.03700334466844297,
+        "max_drawdown": 0.04059495938129427,
         "fee_rate": 0.0,
         "fees_paid": 0.0
       }
@@ -2630,11 +2638,11 @@
     }
   },
   "prices": {
-    "AAPL": 339.98,
-    "MSFT": 462.17,
-    "NVDA": 140.11,
+    "NVDA": 134.85,
     "TTWO": 205.78,
-    "SPY": 740.23
+    "SPY": 740.23,
+    "AAPL": 339.98,
+    "MSFT": 462.17
   },
   "bars": {
     "AAPL": [
@@ -2944,8 +2952,6 @@
       205.78
     ],
     "NVDA": [
-      223.96,
-      217.55,
       217.5,
       224.09,
       225.3,
@@ -3043,7 +3049,9 @@
       140.81,
       141.83,
       141.85,
-      140.11
+      140.11,
+      136.67,
+      134.85
     ],
     "MSFT": [
       506.06,
@@ -3158,6 +3166,6 @@
     "note": null
   },
   "scorecard": {},
-  "last_seen_ts": 1798735614.5136635,
+  "last_seen_ts": 1798755801.0710378,
   "seen_hashes": []
 }
