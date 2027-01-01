@@ -261,7 +261,7 @@
           }
         ],
         "peak_equity": 1000.949134961587,
-        "max_drawdown": 0.0038959052123928215,
+        "max_drawdown": 0.003997876703675992,
         "fee_rate": 0.0,
         "fees_paid": 0.0
       }
@@ -736,18 +736,8 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 807.6740757059468,
+        "cash": 830.0630982029705,
         "positions": {
-          "SPY": {
-            "market_id": "SPY",
-            "token_id": "SPY",
-            "outcome": "long",
-            "title": "SPY",
-            "shares": 0.03094928532509043,
-            "avg_price": 752.1,
-            "opened_at": 1793668471.9745214,
-            "stance": "mean_reversion"
-          },
           "NVDA": {
             "market_id": "NVDA",
             "token_id": "NVDA",
@@ -886,6 +876,20 @@
             "closed_at": 1796604342.4583879,
             "reason": "Stop loss hit -- down -11.3% from entry",
             "pnl": -3.3923297311680543,
+            "stance": "mean_reversion"
+          },
+          {
+            "market_id": "SPY",
+            "token_id": "SPY",
+            "outcome": "long",
+            "title": "SPY",
+            "shares": 0.03094928532509043,
+            "avg_price": 752.1,
+            "exit_price": 723.41,
+            "opened_at": 1793668471.9745214,
+            "closed_at": 1798799786.5996547,
+            "reason": "RSI recovered to 61 -- back to normal",
+            "pnl": -0.8879349959768454,
             "stance": "mean_reversion"
           }
         ],
@@ -1391,18 +1395,8 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 900.4484030839336,
+        "cash": 914.8268838155218,
         "positions": {
-          "SPY": {
-            "market_id": "SPY",
-            "token_id": "SPY",
-            "outcome": "long",
-            "title": "SPY",
-            "shares": 0.019875977290316888,
-            "avg_price": 727.39,
-            "opened_at": 1797716987.532403,
-            "stance": "momentum"
-          },
           "MSFT": {
             "market_id": "MSFT",
             "token_id": "MSFT",
@@ -1718,10 +1712,24 @@
             "reason": "3-bar average dropped below the 10-bar -- trend over",
             "pnl": -4.472413501457368,
             "stance": "momentum"
+          },
+          {
+            "market_id": "SPY",
+            "token_id": "SPY",
+            "outcome": "long",
+            "title": "SPY",
+            "shares": 0.019875977290316888,
+            "avg_price": 727.39,
+            "exit_price": 723.41,
+            "opened_at": 1797716987.532403,
+            "closed_at": 1798799786.600138,
+            "reason": "3-bar average dropped below the 10-bar -- trend over",
+            "pnl": -0.07910638961546113,
+            "stance": "momentum"
           }
         ],
         "peak_equity": 1006.4828311344118,
-        "max_drawdown": 0.019053446592325076,
+        "max_drawdown": 0.01938560718928857,
         "fee_rate": 0.0,
         "fees_paid": 0.0
       }
@@ -1993,7 +2001,7 @@
           }
         ],
         "peak_equity": 1005.5468673719411,
-        "max_drawdown": 0.017202275810704614,
+        "max_drawdown": 0.017494549940900446,
         "fee_rate": 0.0,
         "fees_paid": 0.0
       }
@@ -2098,7 +2106,7 @@
       },
       "portfolio": {
         "starting_cash": 1000.0,
-        "cash": 785.1658794911577,
+        "cash": 873.861867832688,
         "positions": {
           "MSFT": {
             "market_id": "MSFT",
@@ -2108,16 +2116,6 @@
             "shares": 0.18420188259912057,
             "avg_price": 460.21,
             "opened_at": 1798063834.3054864,
-            "stance": "breakout"
-          },
-          "SPY": {
-            "market_id": "SPY",
-            "token_id": "SPY",
-            "outcome": "long",
-            "title": "SPY",
-            "shares": 0.12260818670122087,
-            "avg_price": 734.44,
-            "opened_at": 1798103997.4700696,
             "stance": "breakout"
           }
         },
@@ -2303,10 +2301,24 @@
             "reason": "Fell below the 5-bar low -- breakout failed",
             "pnl": -4.357029042092179,
             "stance": "breakout"
+          },
+          {
+            "market_id": "SPY",
+            "token_id": "SPY",
+            "outcome": "long",
+            "title": "SPY",
+            "shares": 0.12260818670122087,
+            "avg_price": 734.44,
+            "exit_price": 723.41,
+            "opened_at": 1798103997.4700696,
+            "closed_at": 1798799786.6007545,
+            "reason": "Fell below the 5-bar low -- breakout failed",
+            "pnl": -1.3523682993144774,
+            "stance": "breakout"
           }
         ],
         "peak_equity": 1001.7215679772406,
-        "max_drawdown": 0.04059495938129427,
+        "max_drawdown": 0.04265368484577526,
         "fee_rate": 0.0,
         "fees_paid": 0.0
       }
@@ -2563,7 +2575,7 @@
           }
         ],
         "peak_equity": 1006.089624999775,
-        "max_drawdown": 0.019266719224841456,
+        "max_drawdown": 0.01976272196523817,
         "fee_rate": 0.0,
         "fees_paid": 0.0
       }
@@ -2638,11 +2650,11 @@
     }
   },
   "prices": {
-    "NVDA": 134.85,
-    "TTWO": 205.78,
-    "SPY": 740.23,
+    "SPY": 723.41,
     "AAPL": 339.98,
-    "MSFT": 462.17
+    "MSFT": 462.17,
+    "NVDA": 134.85,
+    "TTWO": 205.78
   },
   "bars": {
     "AAPL": [
@@ -2748,9 +2760,6 @@
       339.98
     ],
     "SPY": [
-      768.56,
-      773.26,
-      773.03,
       770.56,
       772.49,
       777.88,
@@ -2847,7 +2856,10 @@
       728.7,
       734.44,
       740.23,
-      740.23
+      738.58,
+      736.27,
+      729.61,
+      723.41
     ],
     "TTWO": [
       253.57,
@@ -3166,6 +3178,6 @@
     "note": null
   },
   "scorecard": {},
-  "last_seen_ts": 1798772257.0985777,
+  "last_seen_ts": 1798799786.608332,
   "seen_hashes": []
 }

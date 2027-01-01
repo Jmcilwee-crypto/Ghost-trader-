@@ -1,6 +1,3 @@
-{"ts": 1789126152.643399, "bot": "vol-momentum", "symbol": "SPY", "action": "buy", "price": 757.83, "usd": 10.75, "reason": "10-bar average is 1.08% above the 50-bar -- uptrend; volatility 0.54% vs 2.00% target -> sizing at 100% (moved -1.9%)", "strength_pct": 21.5}
-{"ts": 1789126152.6437929, "bot": "momentum-tp", "symbol": "SPY", "action": "buy", "price": 757.83, "usd": 10.75, "reason": "10-bar average is 1.08% above the 50-bar -- uptrend", "strength_pct": 21.5}
-{"ts": 1789126152.644235, "bot": "buy-and-hold", "symbol": "SPY", "action": "buy", "price": 757.83, "usd": 50.0, "reason": "Baseline -- buy once and hold, for comparison", "strength_pct": 100.0}
 {"ts": 1789158632.279109, "bot": "breakout-20", "symbol": "IBM", "action": "buy", "price": 243.27, "usd": 45.82, "reason": "Broke above its 20-bar high by 1.39%", "strength_pct": 91.6}
 {"ts": 1789177027.38385, "bot": "breakout-20", "symbol": "AAPL", "action": "buy", "price": 332.27, "usd": 43.56, "reason": "Broke above its 20-bar high by 1.24%", "strength_pct": 87.1}
 {"ts": 1789419727.601654, "bot": "momentum-5/20", "symbol": "NVDA", "action": "sell", "price": 210.96, "pnl": -0.74, "reason": "5-bar average dropped below the 20-bar -- trend over", "strength_pct": 50.0}
@@ -298,3 +295,6 @@
 {"ts": 1798706631.0902073, "bot": "risky-momentum-3/10", "symbol": "TTWO", "action": "sell", "price": 205.78, "pnl": -0.15, "reason": "3-bar average dropped below the 10-bar -- trend over", "strength_pct": 50.0}
 {"ts": 1798755801.0568657, "bot": "risky-momentum-3/10", "symbol": "NVDA", "action": "sell", "price": 134.85, "pnl": -4.47, "reason": "3-bar average dropped below the 10-bar -- trend over", "strength_pct": 50.0}
 {"ts": 1798755801.0572574, "bot": "risky-breakout-10", "symbol": "NVDA", "action": "sell", "price": 134.85, "pnl": -4.36, "reason": "Fell below the 5-bar low -- breakout failed", "strength_pct": 50.0}
+{"ts": 1798799786.5997329, "bot": "meanrev-35", "symbol": "SPY", "action": "sell", "price": 723.41, "pnl": -0.89, "reason": "RSI recovered to 61 -- back to normal", "strength_pct": 50.0}
+{"ts": 1798799786.6001725, "bot": "risky-momentum-3/10", "symbol": "SPY", "action": "sell", "price": 723.41, "pnl": -0.08, "reason": "3-bar average dropped below the 10-bar -- trend over", "strength_pct": 50.0}
+{"ts": 1798799786.6007838, "bot": "risky-breakout-10", "symbol": "SPY", "action": "sell", "price": 723.41, "pnl": -1.35, "reason": "Fell below the 5-bar low -- breakout failed", "strength_pct": 50.0}
